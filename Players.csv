@@ -1,0 +1,1592 @@
+﻿PLAYER_ID,FIRST_NAME,LAST_NAME,NATIONALITY,DOB,TEAM,JERSEY_NUMBER,POSITION,HEIGHT,WEIGHT,FOOT
+ply1910,Oliver,Baumann,Germany,6/2/1990,1899 Hoffenheim,1,Goalkeeper,187,82,R
+ply1912,Philipp,Pentke,Germany,5/1/1985,1899 Hoffenheim,12,Goalkeeper,191,84,R
+ply1914,Kevin,Akpoguma,Nigeria,4/19/1995,1899 Hoffenheim,25,Defender,192,85,R
+ply1915,Ermin,Bičakčić,Bosnia-Herzegovina,1/24/1990,1899 Hoffenheim,4,Defender,185,85,R
+ply1918,Benjamin,Hübner,Germany,7/4/1989,1899 Hoffenheim,21,Defender,193,86,L
+ply1919,Ozan,Kabak,Turkey,3/25/2000,1899 Hoffenheim,5,Defender,186,86,R
+ply1920,Pavel,Kadeřábek,Czech Republic,4/25/1992,1899 Hoffenheim,3,Defender,182,81,R
+ply1922,Stanley,N'Soki,France,4/9/1999,1899 Hoffenheim,34,Defender,184,83,L
+ply1923,Kevin,Vogt,Germany,9/23/1991,1899 Hoffenheim,22,Defender,194,87,R
+ply1924,Christoph,Baumgartner,Austria,8/1/1999,1899 Hoffenheim,14,Midfielder,180,73,R
+ply1925,Finn,Becker,Germany,6/8/2000,1899 Hoffenheim,20,Midfielder,177,74,L
+ply1928,Dennis,Geiger,Germany,6/10/1998,1899 Hoffenheim,8,Midfielder,173,65,R
+ply1930,Sebastian,Rudy,Germany,2/28/1990,1899 Hoffenheim,16,Midfielder,180,74,R
+ply1932,Angelo,Stiller,Germany,4/4/2001,1899 Hoffenheim,13,Midfielder,183,73,L
+ply1935,Ihlas,Bebou,Togo,4/23/1994,1899 Hoffenheim,9,Forward,185,78,R
+ply1936,Jacob Bruun,Larsen,Denmark,9/19/1998,1899 Hoffenheim,7,Forward,183,75,R
+ply1937,Munas,Dabbur,Israel,5/14/1992,1899 Hoffenheim,10,Forward,182,76,R
+ply1938,Andrej,Kramarić,Croatia,6/19/1991,1899 Hoffenheim,27,Forward,177,73,R
+ply1,Sebastiano,Desplanches,Italy,3/11/2003,AC Milan,91,Goalkeeper,188,78,L
+ply10,Alessandro,Florenzi,Italy,3/11/1991,AC Milan,25,Defender,173,67,R
+ply11,Matteo,Gabbia,Italy,10/21/1999,AC Milan,46,Defender,186,78,R
+ply12,Theo,Hernández,France,10/6/1997,AC Milan,19,Defender,184,81,L
+ply13,Pierre,Kalulu,France,6/5/2000,AC Milan,20,Defender,179,69,R
+ply14,Simon,Kjær,Denmark,3/26/1989,AC Milan,24,Defender,191,82,R
+ply16,Fikayo,Tomori,England,12/19/1997,AC Milan,23,Defender,184,78,R
+ply17,Yacine,Adli,France,7/29/2000,AC Milan,7,Midfielder,186,73,R
+ply18,Tiemoué,Bakayoko,France,8/17/1994,AC Milan,14,Midfielder,189,77,R
+ply19,Ismaël,Bennacer,Algeria,12/1/1997,AC Milan,4,Midfielder,175,70,L
+ply2,Andreas,Jungdal,Denmark,2/22/2002,AC Milan,96,Goalkeeper,195,82,R
+ply21,Charles De,Ketelaere,Belgium,3/10/2001,AC Milan,90,Midfielder,192,74,L
+ply22,Rade,Krunić,Bosnia-Herzegovina,10/7/1993,AC Milan,33,Midfielder,184,74,R
+ply24,Sandro,Tonali,Italy,5/8/2000,AC Milan,8,Midfielder,181,79,R
+ply25,Aster,Vranckx,Belgium,10/4/2002,AC Milan,40,Midfielder,183,78,R
+ply26,Olivier,Giroud,France,9/30/1986,AC Milan,9,Forward,193,91,L
+ply28,Marko,Lazetić,Serbia,1/22/2004,AC Milan,22,Forward,190,79,R
+ply29,Junior,Messias,Brazil,5/13/1991,AC Milan,30,Forward,174,70,L
+ply3,Mike,Maignan,France,7/3/1995,AC Milan,16,Goalkeeper,191,80,R
+ply30,Divock,Origi,Belgium,4/18/1995,AC Milan,27,Forward,185,75,R
+ply31,Rafael,Leão,Portugal,6/10/1999,AC Milan,17,Forward,188,81,R
+ply32,Ante,Rebić,Croatia,9/21/1993,AC Milan,12,Forward,185,78,R
+ply33,Alexis,Saelemaekers,Belgium,6/27/1999,AC Milan,56,Forward,180,72,R
+ply4,Antonio,Mirante,Italy,7/8/1983,AC Milan,83,Goalkeeper,193,79,R
+ply5,Lapo,Nava,Italy,1/22/2004,AC Milan,92,Goalkeeper,189,70,R
+ply6,Ciprian,Tătăruşanu,Romania,2/9/1986,AC Milan,1,Goalkeeper,198,90,R
+ply7,Fodé,Ballo-Touré,Senegal,1/3/1997,AC Milan,5,Defender,182,70,L
+ply8,Davide,Calabria,Italy,12/6/1996,AC Milan,2,Defender,177,77,R
+ply9,Sergiño,Dest,USA,11/3/2000,AC Milan,21,Defender,175,62,R
+ply1951,Cican,Stanković,Austria,11/4/1992,AEK Athen,23,Goalkeeper,186,80,R
+ply1953,Panagiotis,Tsintotas,Greece,7/4/1993,AEK Athen,1,Goalkeeper,192,87,R
+ply1954,Gerasimos,Mitoglou,Greece,10/20/1999,AEK Athen,24,Defender,195,85,R
+ply1955,Milad,Mohammadi,Iran,9/29/1993,AEK Athen,3,Defender,178,79,L
+ply1957,Alexandros,Parras,Greece,5/12/1998,AEK Athen,18,Defender,182,67,L
+ply1961,Giorgos,Tzavellas,Greece,11/26/1987,AEK Athen,31,Defender,183,77,L
+ply1963,Nordin,Amrabat,Morocco,3/31/1987,AEK Athen,7,Midfielder,179,73,R
+ply1965,Alexander,Fransson,Sweden,4/2/1994,AEK Athen,14,Midfielder,180,74,R
+ply1967,Konstantinos,Galanopoulos,Greece,12/28/1997,AEK Athen,25,Midfielder,172,72,R
+ply1968,Ehsan,Hajsafi,Iran,2/25/1990,AEK Athen,26,Midfielder,176,74,L
+ply1970,Petros,Mantalos,Greece,8/31/1991,AEK Athen,20,Midfielder,176,73,R
+ply1972,Konstantinos,Roukounakis,Greece,7/17/2001,AEK Athen,46,Midfielder,183,77,L
+ply1973,Anel,Šabanadžović,Bosnia-Herzegovina,5/24/1999,AEK Athen,44,Midfielder,182,70,R
+ply1974,Damian,Szymański,Poland,6/16/1995,AEK Athen,4,Midfielder,183,76,R
+ply1975,Steven,Zuber,Switzerland,8/17/1991,AEK Athen,17,Midfielder,182,72,R
+ply1976,Sergio,Araujo,Argentina,1/28/1992,AEK Athen,11,Forward,180,81,R
+ply1978,Levi,García,Trinidad & Tobago,11/20/1997,AEK Athen,9,Forward,182,78,L
+ply35,Remko,Pasveer,Netherlands,11/8/1983,AFC Ajax,22,Goalkeeper,187,88,R
+ply36,Maarten,Stekelenburg,Netherlands,9/22/1982,AFC Ajax,1,Goalkeeper,197,84,R
+ply37,Youri,Baas,Netherlands,3/17/2003,AFC Ajax,25,Defender,182,71,L
+ply38,Calvin,Bassey,Nigeria,12/31/1999,AFC Ajax,3,Defender,185,76,L
+ply39,Daley,Blind,Netherlands,3/9/1990,AFC Ajax,17,Defender,180,72,L
+ply40,Ahmetcan,Kaplan,Turkey,1/16/2003,AFC Ajax,13,Defender,190,72,L
+ply41,Lisandro,Magallán,Argentina,9/27/1993,AFC Ajax,29,Defender,185,79,R
+ply42,Kik,Pierie,Netherlands,7/20/2000,AFC Ajax,39,Defender,183,72,L
+ply45,Jorge,Sánchez,Mexico,12/10/1997,AFC Ajax,19,Defender,175,71,R
+ply46,Jurriën,Timber,Netherlands,6/17/2001,AFC Ajax,2,Defender,179,62,R
+ply47,Owen,Wijndal,Netherlands,11/28/1999,AFC Ajax,5,Defender,176,65,L
+ply48,Edson,Álvarez,Mexico,10/24/1997,AFC Ajax,4,Midfielder,187,72,R
+ply49,Steven,Berghuis,Netherlands,12/19/1991,AFC Ajax,23,Midfielder,182,75,L
+ply51,Florian,Grillitsch,Austria,8/7/1995,AFC Ajax,21,Midfielder,187,77,R
+ply52,Davy,Klaassen,Netherlands,2/21/1993,AFC Ajax,6,Midfielder,179,70,R
+ply53,Kenneth,Taylor,Netherlands,5/16/2002,AFC Ajax,8,Midfielder,182,66,L
+ply54,Steven,Bergwijn,Netherlands,10/8/1997,AFC Ajax,7,Forward,178,69,R
+ply55,Brian,Brobbey,Netherlands,2/1/2002,AFC Ajax,9,Forward,180,72,R
+ply56,Francisco,Conceição,Portugal,12/14/2002,AFC Ajax,35,Forward,170,60,L
+ply57,Mohammed,Kudus,Ghana,8/2/2000,AFC Ajax,20,Forward,177,70,L
+ply58,Lorenzo,Lucca,Italy,9/10/2000,AFC Ajax,18,Forward,201,80,R
+ply60,Dušan,Tadić,Serbia,11/20/1988,AFC Ajax,10,Forward,181,76,L
+ply2215,Vid,Belec,Slovenia,6/6/1990,APOEL Nikosia,27,Goalkeeper,193,84,R
+ply2219,Ángel,Crespo,Spain,2/9/1987,APOEL Nikosia,15,Defender,183,72,R
+ply2220,Issam,Chebake,Morocco,10/12/1989,APOEL Nikosia,14,Defender,175,73,R
+ply2222,Franco,Ferrari,Argentina,5/9/1992,APOEL Nikosia,3,Defender,167,67,L
+ply2224,Andreas,Karo,Cyprus,9/9/1996,APOEL Nikosia,2,Defender,190,80,R
+ply2227,Danny,Blum,Germany,1/7/1991,APOEL Nikosia,17,Midfielder,183,83,L
+ply2231,Murtaz,Daushvili,Georgia,5/1/1989,APOEL Nikosia,8,Midfielder,178,77,R
+ply2235,Amel,Mujanić,Sweden,4/1/2001,APOEL Nikosia,23,Midfielder,180,74,R
+ply2237,Rafael,Moreira,Portugal,4/5/2002,APOEL Nikosia,90,Midfielder,177,64,R
+ply2238,Kingsley,Sarfo,Ghana,2/13/1995,APOEL Nikosia,44,Midfielder,166,66,L
+ply2240,Lucas,Villafáñez,Argentina,10/4/1991,APOEL Nikosia,10,Midfielder,171,65,R
+ply2245,Giorgi,Kvilitaia,Georgia,10/1/1993,APOEL Nikosia,11,Forward,193,82,R
+ply2529,Karl,Hein,Estonia,4/13/2002,Arsenal FC,31,Goalkeeper,193,76,R
+ply2530,Aaron,Ramsdale,England,5/14/1998,Arsenal FC,1,Goalkeeper,190,77,R
+ply2531,Matt,Turner,USA,6/24/1994,Arsenal FC,30,Goalkeeper,191,88,R
+ply2534,Rob,Holding,England,9/20/1995,Arsenal FC,16,Defender,189,81,R
+ply2535,William,Saliba,France,3/24/2001,Arsenal FC,12,Defender,192,87,R
+ply2537,Takehiro,Tomiyasu,Japan,11/5/1998,Arsenal FC,18,Defender,188,84,R
+ply2538,Ben,White,England,10/8/1997,Arsenal FC,4,Defender,186,77,R
+ply2539,Cătălin,Cîrjan,Romania,12/1/2002,Arsenal FC,44,Midfielder,178,62,R
+ply2541,Mohamed,Elneny,Egypt,7/11/1992,Arsenal FC,25,Midfielder,179,70,R
+ply2542,Albert,Lokonga,Belgium,10/22/1999,Arsenal FC,23,Midfielder,183,67,R
+ply2544,Martin,Ødegaard,Norway,12/17/1998,Arsenal FC,8,Midfielder,178,68,L
+ply2545,Bukayo,Saka,England,9/5/2001,Arsenal FC,7,Midfielder,178,65,L
+ply2546,Matt,Smith,England,10/5/2000,Arsenal FC,72,Midfielder,176,70,R
+ply2547,Emile Smith,Rowe,England,7/28/2000,Arsenal FC,10,Midfielder,182,76,R
+ply2548,Granit,Xhaka,Switzerland,9/27/1992,Arsenal FC,34,Midfielder,186,82,L
+ply2549,Gabriel,Martinelli,Brazil,6/18/2001,Arsenal FC,11,Forward,178,75,R
+ply2551,Reiss,Nelson,England,12/10/1999,Arsenal FC,24,Forward,175,71,R
+ply2552,Eddie,Nketiah,England,5/30/1999,Arsenal FC,14,Forward,180,73,R
+ply1986,Thomas,Didillon,France,11/28/1995,AS Monaco,30,Goalkeeper,193,84,L
+ply1987,Yann,Lienard,France,3/16/2003,AS Monaco,50,Goalkeeper,192,82,R
+ply1988,Alexander,Nübel,Germany,9/30/1996,AS Monaco,16,Goalkeeper,193,86,R
+ply1989,Ruben,Aguilar,France,4/26/1993,AS Monaco,26,Defender,172,71,R
+ply1990,Benoît,Badiashile,France,3/26/2001,AS Monaco,5,Defender,194,75,L
+ply1991,Caio,Henrique,Brazil,7/31/1997,AS Monaco,12,Defender,179,70,L
+ply1992,Axel,Disasi,France,3/11/1998,AS Monaco,6,Defender,190,86,R
+ply1993,Ismail,Jakobs,Germany,8/17/1999,AS Monaco,14,Defender,183,75,L
+ply1994,Guillermo,Maripán,Chile,5/6/1994,AS Monaco,3,Defender,194,83,R
+ply1995,Yllan,Okou,France,12/23/2002,AS Monaco,38,Defender,180,65,L
+ply1996,Malang,Sarr,France,1/23/1999,AS Monaco,23,Defender,182,73,L
+ply1998,Maghnes,Akliouche,Algeria,2/25/2002,AS Monaco,21,Midfielder,175,63,L
+ply2000,Mohamed,Camara,Mali,1/6/2000,AS Monaco,4,Midfielder,175,69,R
+ply2001,Youssouf,Fofana,France,1/10/1999,AS Monaco,19,Midfielder,176,74,R
+ply2002,Aleksandr,Golovin,Russia,5/30/1996,AS Monaco,17,Midfielder,180,69,R
+ply2003,Jean,Lucas,Brazil,6/22/1998,AS Monaco,11,Midfielder,181,78,R
+ply2004,Félix,Lemaréchal,France,8/7/2003,AS Monaco,29,Midfielder,181,73,R
+ply2006,Eliot,Matazo,Belgium,2/15/2002,AS Monaco,15,Midfielder,174,67,R
+ply2008,Myron,Boadu,Netherlands,1/14/2001,AS Monaco,9,Forward,181,67,R
+ply2009,Gelson,Martins,Portugal,5/11/1995,AS Monaco,77,Forward,173,74,R
+ply2010,Willem,Geubbels,France,8/16/2001,AS Monaco,53,Forward,185,72,R
+ply2012,Pietro,Boer,Italy,5/12/2002,AS Roma,63,Goalkeeper,193,80,R
+ply2013,Rui,Patrício,Portugal,2/15/1988,AS Roma,1,Goalkeeper,190,84,L
+ply2014,Mile,Svilar,Belgium,8/27/1999,AS Roma,99,Goalkeeper,189,82,R
+ply2018,Rick,Karsdorp,Netherlands,2/11/1995,AS Roma,2,Defender,184,80,R
+ply2020,Marash,Kumbulla,Albania,2/8/2000,AS Roma,24,Defender,190,78,R
+ply2021,Gianluca,Mancini,Italy,4/17/1996,AS Roma,23,Defender,191,82,R
+ply2023,Chris,Smalling,England,11/22/1989,AS Roma,6,Defender,194,90,R
+ply2024,Leonardo,Spinazzola,Italy,3/25/1993,AS Roma,37,Defender,186,75,R
+ply2025,Matías,Viña,Uruguay,11/9/1997,AS Roma,17,Defender,180,73,L
+ply2026,Edoardo,Bove,Italy,5/16/2002,AS Roma,52,Midfielder,176,63,R
+ply2028,Bryan,Cristante,Italy,3/3/1995,AS Roma,4,Midfielder,187,85,R
+ply2029,Ebrima,Darboe,Gambia,6/6/2001,AS Roma,55,Midfielder,178,69,R
+ply2031,Nemanja,Matić,Serbia,8/1/1988,AS Roma,8,Midfielder,194,85,L
+ply2033,Filippo,Tripi,Italy,1/6/2002,AS Roma,65,Midfielder,179,69,R
+ply2034,Cristian,Volpato,Australia,11/15/2003,AS Roma,62,Midfielder,187,75,L
+ply2035,Nicola,Zalewski,Poland,1/23/2002,AS Roma,59,Midfielder,175,65,R
+ply2036,Andrea,Belotti,Italy,12/20/1993,AS Roma,11,Forward,181,84,R
+ply2037,Stephan El,Shaarawy,Italy,10/27/1992,AS Roma,92,Forward,178,72,R
+ply2038,Eldor,Shomurodov,Uzbekistan,6/29/1995,AS Roma,14,Forward,190,76,R
+ply2039,Nicolò,Zaniolo,Italy,7/2/1999,AS Roma,22,Forward,190,79,L
+ply63,Juan,Musso,Argentina,5/6/1994,Atalanta,1,Goalkeeper,191,93,R
+ply64,Francesco,Rossi,Italy,4/27/1991,Atalanta,31,Goalkeeper,193,83,R
+ply65,Marco,Sportiello,Italy,5/10/1992,Atalanta,57,Goalkeeper,192,87,R
+ply66,Merih,Demiral,Turkey,3/5/1998,Atalanta,28,Defender,192,87,R
+ply67,Berat,Djimsiti,Albania,2/19/1993,Atalanta,19,Defender,191,83,R
+ply68,Hans,Hateboer,Netherlands,1/9/1994,Atalanta,33,Defender,187,74,R
+ply69,Joakim,Mæhle,Denmark,5/20/1997,Atalanta,3,Defender,185,79,R
+ply70,Caleb,Okoli,Italy,7/13/2001,Atalanta,5,Defender,189,72,R
+ply71,José,Palomino,Argentina,1/5/1990,Atalanta,6,Defender,188,87,L
+ply72,Matteo,Ruggeri,Italy,7/11/2002,Atalanta,22,Defender,187,69,L
+ply73,Giorgio,Scalvini,Italy,12/11/2003,Atalanta,42,Defender,194,76,R
+ply74,Brandon,Soppy,France,2/21/2002,Atalanta,93,Defender,181,80,R
+ply75,Rafael,Tolói,Italy,10/10/1990,Atalanta,2,Defender,185,75,R
+ply76,Davide,Zappacosta,Italy,6/11/1992,Atalanta,77,Defender,182,70,R
+ply77,Marten de,Roon,Netherlands,3/29/1991,Atalanta,15,Midfielder,185,76,R
+ply79,Teun,Koopmeiners,Netherlands,2/28/1998,Atalanta,7,Midfielder,184,77,L
+ply80,Ruslan,Malinovskiy,Ukraine,5/4/1993,Atalanta,18,Midfielder,181,79,L
+ply81,Mario,Pašalić,Croatia,2/9/1995,Atalanta,88,Midfielder,189,82,R
+ply82,Nadir,Zortea,Italy,6/19/1999,Atalanta,21,Midfielder,176,65,R
+ply83,Jérémie,Boga,Ivory Coast,1/3/1997,Atalanta,10,Forward,174,68,R
+ply85,Ademola,Lookman,Nigeria,10/20/1997,Atalanta,11,Forward,174,71,R
+ply86,Luis,Muriel,Colombia,4/16/1991,Atalanta,9,Forward,179,75,R
+ply87,Duván,Zapata,Colombia,4/1/1991,Atalanta,91,Forward,189,88,R
+ply100,Nahuel,Molina,Argentina,4/6/1998,Atlético Madrid,16,Defender,175,72,R
+ply103,Stefan,Savić,Montenegro,1/8/1991,Atlético Madrid,15,Defender,187,80,R
+ply104,Sergio,Diez,Spain,7/28/2003,Atlético Madrid,30,Defender,180,75,R
+ply105,Axel,Witsel,Belgium,1/12/1989,Atlético Madrid,20,Defender,186,81,R
+ply107,Yannick,Carrasco,Belgium,9/4/1993,Atlético Madrid,21,Midfielder,181,73,R
+ply108,Rodrigo de,Paul,Argentina,5/24/1994,Atlético Madrid,5,Midfielder,180,70,R
+ply110,Geoffrey,Kondogbia,Central Afr. Republic,2/15/1993,Atlético Madrid,4,Midfielder,188,76,L
+ply111,Thomas,Lemar,France,11/12/1995,Atlético Madrid,11,Midfielder,171,66,L
+ply112,Marcos,Llorente,Spain,1/30/1995,Atlético Madrid,14,Midfielder,184,74,R
+ply114,Ángel,Correa,Argentina,3/9/1995,Atlético Madrid,10,Forward,171,70,R
+ply115,Antoine,Griezmann,France,3/21/1991,Atlético Madrid,8,Forward,176,73,L
+ply117,Matheus,Cunha,Brazil,5/27/1999,Atlético Madrid,9,Forward,184,75,R
+ply118,Álvaro,Morata,Spain,10/23/1992,Atlético Madrid,19,Forward,187,82,R
+ply89,Ivo,Grbić,Croatia,1/18/1996,Atlético Madrid,1,Goalkeeper,195,83,R
+ply90,Jan,Oblak,Slovenia,1/7/1993,Atlético Madrid,13,Goalkeeper,188,87,R
+ply92,Adrián,Corral,Spain,1/5/2003,Atlético Madrid,48,Defender,183,77,L
+ply94,Felipe,Monteiro,Brazil,5/16/1989,Atlético Madrid,18,Defender,190,84,R
+ply96,José,Giménez,Uruguay,1/20/1995,Atlético Madrid,2,Defender,185,80,R
+ply99,Mario,Hermoso,Spain,6/18/1995,Atlético Madrid,22,Defender,184,76,L
+ply1525,Lukáš,Hrádecký,Finland,11/24/1989,Bayer Leverkusen,1,Goalkeeper,192,83,R
+ply1526,Niklas,Lomb,Germany,7/28/1993,Bayer Leverkusen,36,Goalkeeper,186,84,R
+ply1527,Andrey,Lunev,Russia,11/13/1991,Bayer Leverkusen,40,Goalkeeper,190,80,R
+ply1529,Mitchel,Bakker,Netherlands,6/20/2000,Bayer Leverkusen,5,Defender,185,85,L
+ply1530,Timothy,Fosu-Mensah,Netherlands,1/2/1998,Bayer Leverkusen,24,Defender,185,80,R
+ply1531,Jeremie,Frimpong,Netherlands,12/10/2000,Bayer Leverkusen,30,Defender,171,63,R
+ply1532,Piero,Hincapié,Ecuador,1/9/2002,Bayer Leverkusen,3,Defender,183,66,L
+ply1533,Odilon,Kossounou,Ivory Coast,1/4/2001,Bayer Leverkusen,6,Defender,191,79,R
+ply1534,Daley,Sinkgraven,Netherlands,7/4/1995,Bayer Leverkusen,22,Defender,179,66,L
+ply1535,Jonathan,Tah,Germany,2/11/1996,Bayer Leverkusen,4,Defender,195,98,R
+ply1536,Edmond,Tapsoba,Burkina Faso,2/2/1999,Bayer Leverkusen,12,Defender,194,85,R
+ply1537,Amine,Adli,France,5/10/2000,Bayer Leverkusen,21,Midfielder,174,60,L
+ply1538,Nadiem,Amiri,Germany,10/27/1996,Bayer Leverkusen,11,Midfielder,180,73,R
+ply1539,Robert,Andrich,Germany,9/22/1994,Bayer Leverkusen,8,Midfielder,187,83,R
+ply1540,Charles,Aránguiz,Chile,4/17/1989,Bayer Leverkusen,20,Midfielder,171,68,R
+ply1542,Kerem,Demirbay,Germany,7/3/1993,Bayer Leverkusen,10,Midfielder,183,74,L
+ply1544,Exequiel,Palacios,Argentina,10/5/1998,Bayer Leverkusen,25,Midfielder,177,67,R
+ply1545,Zidan,Sertdemir,Denmark,2/4/2005,Bayer Leverkusen,29,Midfielder,183,71,L
+ply1546,Florian,Wirtz,Germany,5/3/2003,Bayer Leverkusen,27,Midfielder,176,70,R
+ply1547,Karim,Bellarabi,Germany,4/8/1990,Bayer Leverkusen,38,Forward,184,81,R
+ply1548,Moussa,Diaby,France,7/7/1999,Bayer Leverkusen,19,Forward,170,67,L
+ply1549,Adam,Hložek,Czech Republic,7/25/2002,Bayer Leverkusen,23,Forward,188,74,R
+ply1551,Patrik,Schick,Czech Republic,1/24/1996,Bayer Leverkusen,14,Forward,191,85,L
+ply122,Manuel,Neuer,Germany,3/27/1986,Bayern München,1,Goalkeeper,193,92,R
+ply124,Sven,Ulreich,Germany,8/3/1988,Bayern München,26,Goalkeeper,192,87,R
+ply125,Alphonso,Davies,Canada,11/2/2000,Bayern München,19,Defender,185,77,L
+ply126,Matthijs de,Ligt,Netherlands,8/12/1999,Bayern München,4,Defender,189,89,R
+ply127,Lucas,Hernández,France,2/14/1996,Bayern München,21,Defender,184,79,L
+ply128,Noussair,Mazraoui,Morocco,11/14/1997,Bayern München,40,Defender,183,78,R
+ply129,Benjamin,Pavard,France,3/28/1996,Bayern München,5,Defender,186,81,R
+ply130,Bouna,Sarr,Senegal,1/31/1992,Bayern München,20,Defender,178,71,R
+ply132,Dayot,Upamecano,France,10/27/1998,Bayern München,2,Defender,186,90,R
+ply133,Leon,Goretzka,Germany,2/6/1995,Bayern München,8,Midfielder,189,82,R
+ply134,Ryan,Gravenberch,Netherlands,6/15/2002,Bayern München,38,Midfielder,190,83,R
+ply135,Joshua,Kimmich,Germany,2/8/1995,Bayern München,6,Midfielder,177,75,R
+ply136,Jamal,Musiala,Germany,2/26/2003,Bayern München,42,Midfielder,183,70,R
+ply137,Marcel,Sabitzer,Austria,3/17/1994,Bayern München,18,Midfielder,177,76,R
+ply138,Paul,Wanner,Germany,12/23/2005,Bayern München,14,Midfielder,185,72,L
+ply139,Eric Maxim,Choupo-Moting,Cameroon,3/23/1989,Bayern München,13,Forward,191,90,R
+ply140,Kingsley,Coman,France,6/13/1996,Bayern München,11,Forward,180,76,R
+ply141,Serge,Gnabry,Germany,7/14/1995,Bayern München,7,Forward,176,77,R
+ply142,Sadio,Mané,Senegal,4/10/1992,Bayern München,17,Forward,174,69,R
+ply143,Thomas,Müller,Germany,9/13/1989,Bayern München,25,Forward,185,76,R
+ply144,Leroy,Sané,Germany,1/11/1996,Bayern München,10,Forward,183,80,L
+ply145,Mathys,Tel,France,4/27/2005,Bayern München,39,Forward,183,75,R
+ply161,Emre,Bilgin,Turkey,2/26/2004,Beşiktaş,99,Goalkeeper,188,80,L
+ply162,Ersin,Destanoğlu,Turkey,1/1/2001,Beşiktaş,1,Goalkeeper,195,88,R
+ply163,Mert,Günok,Turkey,3/1/1989,Beşiktaş,34,Goalkeeper,196,92,R
+ply164,Utku,Yuvakuran,Turkey,11/2/1997,Beşiktaş,97,Goalkeeper,192,81,R
+ply167,Arthur,Masuaku,Congo DR,11/7/1993,Beşiktaş,25,Defender,179,70,L
+ply168,Umut,Meraş,Turkey,12/20/1995,Beşiktaş,77,Defender,178,73,L
+ply170,Valentin,Rosier,France,8/19/1996,Beşiktaş,2,Defender,175,70,R
+ply171,Romain,Saïss,Morocco,3/26/1990,Beşiktaş,26,Defender,188,80,L
+ply174,Welinton,Souza,Brazil,4/10/1989,Beşiktaş,23,Defender,181,81,R
+ply176,Dele,Alli,England,4/11/1996,Beşiktaş,11,Midfielder,188,80,R
+ply177,Gedson,Fernandes,Portugal,1/9/1999,Beşiktaş,83,Midfielder,184,71,R
+ply178,Atiba,Hutchinson,Canada,2/8/1983,Beşiktaş,13,Midfielder,187,83,R
+ply180,Kerem,Kesgin,Turkey,11/5/2000,Beşiktaş,17,Midfielder,176,76,R
+ply183,Salih,Uçan,Turkey,1/6/1994,Beşiktaş,8,Midfielder,182,72,R
+ply184,Necip,Uysal,Turkey,1/24/1991,Beşiktaş,20,Midfielder,180,76,R
+ply186,Tyler,Boyd,USA,12/30/1994,Beşiktaş,30,Forward,183,74,R
+ply187,Rachid,Ghezzal,Algeria,5/9/1992,Beşiktaş,18,Forward,182,70,L
+ply188,Jackson,Muleka,Congo DR,10/4/1999,Beşiktaş,40,Forward,180,77,R
+ply189,Georges-Kévin,N'Koudou,France,2/13/1995,Beşiktaş,7,Forward,172,68,R
+ply191,Cenk,Tosun,Turkey,6/7/1991,Beşiktaş,9,Forward,183,78,R
+ply192,Wout,Weghorst,Netherlands,8/7/1992,Beşiktaş,10,Forward,197,84,R
+ply1123,Jan,Olschowsky,Germany,11/18/2001,Bor. Mönchengladbach,41,Goalkeeper,182,79,R
+ply1124,Tobias,Sippel,Germany,3/22/1988,Bor. Mönchengladbach,21,Goalkeeper,183,78,R
+ply1125,Yann,Sommer,Switzerland,12/17/1988,Bor. Mönchengladbach,1,Goalkeeper,183,79,R
+ply1126,Ramy,Bensebaini,Algeria,4/16/1995,Bor. Mönchengladbach,25,Defender,186,82,L
+ply1127,Nico,Elvedi,Switzerland,9/30/1996,Bor. Mönchengladbach,30,Defender,189,81,R
+ply1128,Marvin,Friedrich,Germany,12/13/1995,Bor. Mönchengladbach,5,Defender,192,83,R
+ply1129,Ko,Itakura,Japan,1/27/1997,Bor. Mönchengladbach,3,Defender,186,75,R
+ply1130,Tony,Jantschke,Germany,4/7/1990,Bor. Mönchengladbach,24,Defender,177,76,R
+ply1131,Stefan,Lainer,Austria,8/27/1992,Bor. Mönchengladbach,18,Defender,175,73,R
+ply1132,Luca,Netz,Germany,5/15/2003,Bor. Mönchengladbach,20,Defender,180,83,L
+ply1133,Joe,Scally,USA,12/31/2002,Bor. Mönchengladbach,29,Defender,184,80,R
+ply1134,Yvandro Borges,Sanches,Luxembourg,5/24/2004,Bor. Mönchengladbach,38,Midfielder,175,67,R
+ply1135,Oscar,Fraulo,Denmark,12/6/2003,Bor. Mönchengladbach,22,Midfielder,180,77,R
+ply1136,Patrick,Herrmann,Germany,2/12/1991,Bor. Mönchengladbach,7,Midfielder,179,71,R
+ply1137,Jonas,Hofmann,Germany,7/14/1992,Bor. Mönchengladbach,23,Midfielder,176,73,R
+ply1138,Kouadio,Koné,France,5/17/2001,Bor. Mönchengladbach,17,Midfielder,185,80,R
+ply1140,Torben,Müsel,Germany,7/25/1999,Bor. Mönchengladbach,26,Midfielder,185,80,R
+ply1141,Florian,Neuhaus,Germany,3/16/1997,Bor. Mönchengladbach,32,Midfielder,185,74,R
+ply1144,Julian,Weigl,Germany,9/8/1995,Bor. Mönchengladbach,8,Midfielder,186,80,R
+ply1146,Nathan,N'Goumou,France,3/14/2000,Bor. Mönchengladbach,19,Forward,182,70,R
+ply1147,Alassane,Pléa,France,3/10/1993,Bor. Mönchengladbach,14,Forward,181,79,R
+ply1148,Lars,Stindl,Germany,8/26/1988,Bor. Mönchengladbach,13,Forward,181,80,R
+ply1149,Marcus,Thuram,France,8/6/1997,Bor. Mönchengladbach,10,Forward,192,88,R
+ply1150,Hannes,Wolf,Austria,4/16/1999,Bor. Mönchengladbach,11,Forward,179,69,L
+ply193,Gregor,Kobel,Switzerland,12/6/1997,Borussia Dortmund,1,Goalkeeper,196,88,R
+ply194,Marcel,Lotka,Poland,5/25/2001,Borussia Dortmund,35,Goalkeeper,190,85,R
+ply195,Alexander,Meyer,Germany,4/13/1991,Borussia Dortmund,33,Goalkeeper,195,90,R
+ply196,Luca,Unbehaun,Germany,2/27/2001,Borussia Dortmund,38,Goalkeeper,185,82,R
+ply197,Soumaïla,Coulibaly,France,10/14/2003,Borussia Dortmund,44,Defender,190,82,L
+ply198,Raphaël,Guerreiro,Portugal,12/22/1993,Borussia Dortmund,13,Defender,170,71,L
+ply199,Mats,Hummels,Germany,12/16/1988,Borussia Dortmund,15,Defender,191,94,R
+ply200,Mateu,Morey,Spain,3/2/2000,Borussia Dortmund,2,Defender,173,67,R
+ply201,Thomas,Meunier,Belgium,9/12/1991,Borussia Dortmund,24,Defender,191,90,R
+ply202,Felix,Passlack,Germany,5/29/1998,Borussia Dortmund,30,Defender,170,74,R
+ply203,Tom,Rothe,Germany,10/29/2004,Borussia Dortmund,36,Defender,193,88,L
+ply204,Nico,Schlotterbeck,Germany,12/1/1999,Borussia Dortmund,4,Defender,191,86,L
+ply205,Nico,Schulz,Germany,4/1/1993,Borussia Dortmund,14,Defender,181,83,L
+ply206,Niklas,Süle,Germany,9/3/1995,Borussia Dortmund,25,Defender,195,97,R
+ply207,Jude,Bellingham,England,6/29/2003,Borussia Dortmund,22,Midfielder,186,75,R
+ply208,Julian,Brandt,Germany,5/2/1996,Borussia Dortmund,19,Midfielder,185,83,R
+ply209,Emre,Can,Germany,1/12/1994,Borussia Dortmund,23,Midfielder,186,86,R
+ply210,Mahmoud,Dahoud,Germany,1/1/1996,Borussia Dortmund,8,Midfielder,178,68,R
+ply211,Göktan,Gürpüz,Germany,1/22/2003,Borussia Dortmund,42,Midfielder,175,60,R
+ply212,Thorgan,Hazard,Belgium,3/29/1993,Borussia Dortmund,10,Midfielder,175,71,R
+ply213,Abdoulaye,Kamara,Guinea,11/6/2004,Borussia Dortmund,32,Midfielder,182,77,R
+ply214,Justin,Njinmah,Germany,11/15/2000,Borussia Dortmund,49,Midfielder,184,75,R
+ply215,Salih,Özcan,Turkey,1/11/1998,Borussia Dortmund,6,Midfielder,182,74,R
+ply216,Antonios,Papadopoulos,Germany,9/10/1999,Borussia Dortmund,47,Midfielder,185,83,R
+ply217,Gio,Reyna,USA,11/13/2002,Borussia Dortmund,7,Midfielder,185,79,R
+ply218,Marius,Wolf,Germany,5/27/1995,Borussia Dortmund,17,Midfielder,187,81,R
+ply219,Karim,Adeyemi,Germany,1/18/2002,Borussia Dortmund,27,Forward,177,68,L
+ply220,Jamie,Bynoe-Gittens,England,8/8/2004,Borussia Dortmund,43,Forward,175,70,R
+ply221,Sébastien,Haller,Ivory Coast,6/22/1994,Borussia Dortmund,9,Forward,190,82,R
+ply222,Donyell,Malen,Netherlands,1/19/1999,Borussia Dortmund,21,Forward,179,68,R
+ply223,Anthony,Modeste,France,4/14/1988,Borussia Dortmund,20,Forward,187,84,R
+ply224,Youssoufa,Moukoko,Germany,11/20/2004,Borussia Dortmund,18,Forward,179,72,L
+ply225,Marco,Reus,Germany,5/31/1989,Borussia Dortmund,11,Forward,180,71,R
+ply241,Dario,Marzino,Switzerland,9/19/1996,BSC Young Boys,40,Goalkeeper,184,80,R
+ply242,Anthony,Racioppi,Switzerland,12/31/1998,BSC Young Boys,1,Goalkeeper,188,80,R
+ply243,David von,Ballmoos,Switzerland,12/30/1994,BSC Young Boys,26,Goalkeeper,192,90,R
+ply246,Loris,Benito,Switzerland,1/7/1992,BSC Young Boys,23,Defender,186,85,L
+ply248,Mohamed,Camara,Guinea,8/28/1997,BSC Young Boys,13,Defender,191,80,R
+ply249,Ulisses,Garcia,Switzerland,1/11/1996,BSC Young Boys,21,Defender,183,82,L
+ply250,Sandro,Lauper,Switzerland,10/25/1996,BSC Young Boys,30,Defender,186,73,R
+ply251,Fabian,Lustenberger,Switzerland,5/2/1988,BSC Young Boys,28,Defender,182,73,R
+ply252,Quentin,Maceiras,Switzerland,10/10/1995,BSC Young Boys,24,Defender,181,75,R
+ply253,Cédric,Zesiger,Switzerland,6/24/1998,BSC Young Boys,5,Defender,194,88,L
+ply254,Miguel,Chaiwa,Zambia,6/7/2004,BSC Young Boys,14,Midfielder,179,73,R
+ply256,Kastriot,Imeri,Switzerland,6/27/2000,BSC Young Boys,29,Midfielder,181,75,R
+ply257,Cheikh,Niasse,Senegal,1/19/2000,BSC Young Boys,20,Midfielder,188,69,R
+ply258,Esteban,Petignat,Switzerland,5/17/2000,BSC Young Boys,6,Midfielder,177,71,R
+ply259,Fabian,Rieder,Switzerland,2/16/2002,BSC Young Boys,32,Midfielder,181,74,L
+ply260,Donat,Rrudhani,Kosovo,5/2/1999,BSC Young Boys,22,Midfielder,188,78,L
+ply261,Kevin,Rüegg,Switzerland,8/5/1998,BSC Young Boys,17,Midfielder,173,77,R
+ply262,Vincent,Sierro,Switzerland,10/8/1995,BSC Young Boys,8,Midfielder,185,79,R
+ply263,Filip,Ugrinić,Switzerland,1/5/1999,BSC Young Boys,7,Midfielder,184,88,R
+ply265,Meschack,Elia,Congo DR,8/6/1997,BSC Young Boys,15,Forward,173,67,R
+ply266,Christian,Fassnacht,Switzerland,11/11/1993,BSC Young Boys,16,Forward,185,77,R
+ply267,Cedric,Itten,Switzerland,12/27/1996,BSC Young Boys,11,Forward,190,84,R
+ply268,Joël,Monteiro,Portugal,8/5/1999,BSC Young Boys,77,Forward,191,81,R
+ply269,Jean-Pierre,Nsame,Cameroon,5/1/1993,BSC Young Boys,18,Forward,188,89,R
+ply2250,Scott,Bain,Scotland,11/22/1991,Celtic FC,29,Goalkeeper,183,84,R
+ply2251,Joe,Hart,England,4/19/1987,Celtic FC,1,Goalkeeper,196,91,R
+ply2252,Benjamin,Siegrist,Switzerland,1/31/1992,Celtic FC,31,Goalkeeper,196,94,R
+ply2253,Alexandro,Bernabei,Argentina,9/24/2000,Celtic FC,25,Defender,169,65,L
+ply2254,Cameron,Carter-Vickers,USA,12/31/1997,Celtic FC,20,Defender,183,92,R
+ply2255,Reo,Hatate,Japan,11/21/1997,Celtic FC,41,Defender,172,70,R
+ply2256,Moritz,Jenz,Germany,4/30/1999,Celtic FC,6,Defender,190,86,R
+ply2257,Josip,Juranović,Croatia,8/16/1995,Celtic FC,88,Defender,173,69,R
+ply2258,Tony,Ralston,Scotland,11/16/1998,Celtic FC,56,Defender,178,70,R
+ply2259,Carl,Starfelt,Sweden,6/1/1995,Celtic FC,4,Defender,187,83,R
+ply2260,Greg,Taylor,Scotland,11/5/1997,Celtic FC,3,Defender,173,68,L
+ply2261,Stephen,Welsh,Scotland,1/19/2000,Celtic FC,57,Defender,188,78,R
+ply2262,Oliver,Abildgaard,Denmark,6/10/1996,Celtic FC,28,Midfielder,192,86,L
+ply2263,James,Forrest,Scotland,7/7/1991,Celtic FC,49,Midfielder,175,75,R
+ply2264,Sead,Hakšabanović,Montenegro,5/4/1999,Celtic FC,9,Midfielder,174,69,R
+ply2265,Yosuke,Ideguchi,Japan,8/23/1996,Celtic FC,21,Midfielder,171,71,R
+ply2266,James,McCarthy,Ireland,11/12/1990,Celtic FC,16,Midfielder,180,72,R
+ply2267,Callum,McGregor,Scotland,6/14/1993,Celtic FC,42,Midfielder,178,73,L
+ply2268,Aaron,Mooy,Australia,9/15/1990,Celtic FC,13,Midfielder,174,75,R
+ply2270,Matt,O'Riley,England,11/21/2000,Celtic FC,33,Midfielder,187,77,L
+ply2274,Kyogo,Furuhashi,Japan,1/20/1995,Celtic FC,8,Forward,170,63,R
+ply2275,Georgios,Giakoumakis,Greece,12/9/1994,Celtic FC,7,Forward,186,86,R
+ply2277,Daizen,Maeda,Japan,10/20/1997,Celtic FC,38,Forward,173,67,R
+ply270,Marcus,Bettinelli,England,5/24/1992,Chelsea FC,13,Goalkeeper,194,84,R
+ply272,Edouard,Mendy,Senegal,3/1/1992,Chelsea FC,16,Goalkeeper,196,86,R
+ply274,Ben,Chilwell,England,12/21/1996,Chelsea FC,21,Defender,180,78,L
+ply276,Wesley,Fofana,France,12/17/2000,Chelsea FC,33,Defender,190,76,R
+ply277,Reece,James,England,12/8/1999,Chelsea FC,24,Defender,180,91,R
+ply278,Kalidou,Koulibaly,Senegal,6/20/1991,Chelsea FC,26,Defender,187,89,R
+ply279,Thiago,Silva,Brazil,9/22/1984,Chelsea FC,6,Defender,183,79,R
+ply280,Trevoh,Chalobah,England,7/5/1999,Chelsea FC,14,Midfielder,191,84,R
+ply281,Carney,Chukwuemeka,England,10/20/2003,Chelsea FC,30,Midfielder,185,70,R
+ply282,Conor,Gallagher,England,2/6/2000,Chelsea FC,23,Midfielder,182,74,R
+ply283,Kai,Havertz,Germany,6/11/1999,Chelsea FC,29,Midfielder,189,82,L
+ply285,N'Golo,Kanté,France,3/29/1991,Chelsea FC,7,Midfielder,168,68,R
+ply286,Mateo,Kovačić,Croatia,5/6/1994,Chelsea FC,8,Midfielder,177,75,R
+ply287,Ruben,Loftus-Cheek,England,1/23/1996,Chelsea FC,12,Midfielder,191,83,R
+ply288,Mason,Mount,England,1/10/1999,Chelsea FC,19,Midfielder,180,74,R
+ply289,Denis,Zakaria,Switzerland,11/20/1996,Chelsea FC,20,Midfielder,191,81,R
+ply290,Pierre-Emerick,Aubameyang,Gabon,6/18/1989,Chelsea FC,9,Forward,187,80,R
+ply291,Armando,Broja,Albania,9/10/2001,Chelsea FC,18,Forward,191,75,R
+ply292,Christian,Pulišić,USA,9/18/1998,Chelsea FC,10,Forward,177,73,R
+ply293,Raheem,Sterling,England,12/8/1994,Chelsea FC,17,Forward,170,69,R
+ply294,Hakim,Ziyech,Morocco,3/19/1993,Chelsea FC,22,Forward,181,70,L
+ply301,Senne,Lammens,Belgium,7/7/2002,Club Brugge KV,91,Goalkeeper,193,70,R
+ply302,Simon,Mignolet,Belgium,3/6/1988,Club Brugge KV,22,Goalkeeper,193,88,R
+ply304,Dedryck,Boyata,Belgium,11/28/1990,Club Brugge KV,28,Defender,188,84,R
+ply307,Brandon,Mechele,Belgium,1/28/1993,Club Brugge KV,44,Defender,190,81,R
+ply309,Denis,Odoi,Belgium,5/27/1988,Club Brugge KV,6,Defender,178,72,R
+ply311,Eduard,Sobol,Ukraine,4/20/1995,Club Brugge KV,2,Defender,186,74,L
+ply315,Éder,Balanta,Colombia,2/28/1993,Club Brugge KV,3,Midfielder,180,84,L
+ply317,Casper,Nielsen,Denmark,4/29/1994,Club Brugge KV,27,Midfielder,182,71,R
+ply319,Owen,Otasowie,USA,1/6/2001,Club Brugge KV,8,Midfielder,191,82,R
+ply320,Mats,Rits,Belgium,7/18/1993,Club Brugge KV,26,Midfielder,178,73,R
+ply321,Cisse,Sandra,Belgium,12/16/2003,Club Brugge KV,98,Midfielder,184,74,L
+ply322,Hans,Vanaken,Belgium,8/24/1992,Club Brugge KV,20,Midfielder,195,77,R
+ply323,Ruud,Vormer,Netherlands,5/11/1988,Club Brugge KV,25,Midfielder,178,77,R
+ply324,Tajon,Buchanan,Canada,2/8/1999,Club Brugge KV,17,Forward,183,68,R
+ply325,Arne,Engels,Belgium,9/8/2003,Club Brugge KV,94,Forward,185,71,R
+ply326,Ferrán,Jutglà,Spain,2/1/1999,Club Brugge KV,9,Forward,175,75,R
+ply327,Noa,Lang,Netherlands,6/17/1999,Club Brugge KV,10,Forward,173,70,R
+ply328,Cyle,Larin,Canada,4/17/1995,Club Brugge KV,11,Forward,188,86,R
+ply330,Daniel,Pérez,Venezuela,1/17/2002,Club Brugge KV,30,Forward,190,77,R
+ply331,Andreas Skov,Olsen,Denmark,12/29/1999,Club Brugge KV,7,Forward,187,75,L
+ply332,Kamal,Sowah,Ghana,1/9/2000,Club Brugge KV,19,Forward,179,66,L
+ply333,Roman,Yaremchuk,Ukraine,11/27/1995,Club Brugge KV,70,Forward,191,79,R
+ply1560,Milan,Borjan,Canada,10/23/1987,Crvena Zvezda,82,Goalkeeper,195,87,R
+ply1561,Zoran,Popović,Serbia,5/28/1988,Crvena Zvezda,1,Goalkeeper,188,81,R
+ply1562,Nikola,Vasiljević,Serbia,6/24/1996,Crvena Zvezda,27,Goalkeeper,202,93,R
+ply1565,Aleksandar,Dragović,Austria,3/6/1991,Crvena Zvezda,15,Defender,186,84,R
+ply1566,Strahinja,Eraković,Serbia,1/22/2001,Crvena Zvezda,25,Defender,184,75,R
+ply1567,Marko,Gobeljić,Serbia,9/13/1992,Crvena Zvezda,77,Defender,185,80,R
+ply1570,Radovan,Pankov,Serbia,8/5/1995,Crvena Zvezda,6,Defender,185,83,R
+ply1571,Milan,Rodić,Serbia,4/2/1991,Crvena Zvezda,23,Defender,185,81,L
+ply1573,Guélor,Kanga,Gabon,9/1/1990,Crvena Zvezda,8,Midfielder,167,63,R
+ply1574,Kings,Kangwa,Zambia,6/4/1999,Crvena Zvezda,20,Midfielder,170,64,R
+ply1576,Srđan,Mijailović,Serbia,11/10/1993,Crvena Zvezda,33,Midfielder,182,70,R
+ply1578,Stefan,Mitrović,Serbia,8/15/2002,Crvena Zvezda,80,Midfielder,181,70,R
+ply1579,Veljko,Nikolić,Serbia,8/29/1999,Crvena Zvezda,22,Midfielder,178,72,R
+ply1581,Sékou,Sanogo,Ivory Coast,5/5/1989,Crvena Zvezda,35,Midfielder,182,81,L
+ply1583,Nikola,Stanković,Serbia,4/24/2003,Crvena Zvezda,38,Midfielder,181,70,R
+ply1584,El Fardou,Ben,Comoros,6/10/1989,Crvena Zvezda,31,Forward,173,70,L
+ply1586,Kalifa,Coulibaly,Mali,8/21/1991,Crvena Zvezda,70,Forward,197,87,R
+ply1587,Aleksandar,Katai,Serbia,2/6/1991,Crvena Zvezda,10,Forward,182,71,R
+ply1590,Aleksandar,Pešić,Serbia,5/21/1992,Crvena Zvezda,72,Forward,190,87,R
+ply2041,Igor,Akinfeev,Russia,4/8/1986,CSKA Moskva,35,Goalkeeper,186,82,R
+ply2042,Danila,Bokov,Russia,8/9/2002,CSKA Moskva,45,Goalkeeper,185,77,R
+ply2043,Vladislav,Torop,Russia,11/7/2003,CSKA Moskva,49,Goalkeeper,189,84,L
+ply2044,Bruno,Fuchs,Brazil,4/1/1999,CSKA Moskva,3,Defender,190,82,R
+ply2045,Igor,Diveev,Russia,9/27/1999,CSKA Moskva,78,Defender,193,85,R
+ply2047,Vadim,Karpov,Russia,7/14/2002,CSKA Moskva,62,Defender,190,77,R
+ply2048,Matvey,Lukin,Russia,4/27/2004,CSKA Moskva,90,Defender,177,72,L
+ply2051,Georgiy,Shchennikov,Russia,4/27/1991,CSKA Moskva,42,Defender,178,75,L
+ply2052,Willyan,Rocha,Brazil,1/27/1995,CSKA Moskva,4,Defender,193,86,R
+ply2053,Jorge,Carrascal,Colombia,5/25/1998,CSKA Moskva,8,Midfielder,179,70,R
+ply2055,Dmitri,Kaptilovikh,Russia,2/22/2003,CSKA Moskva,48,Midfielder,186,80,R
+ply2056,Konstantin,Kuchaev,Russia,3/18/1998,CSKA Moskva,20,Midfielder,182,74,R
+ply2057,Jesús,Medina,Paraguay,4/30/1997,CSKA Moskva,28,Midfielder,177,70,L
+ply2058,Víctor,Méndez,Chile,9/23/1999,CSKA Moskva,88,Midfielder,170,66,R
+ply2059,Maksim,Mukhin,Russia,11/4/2001,CSKA Moskva,6,Midfielder,181,67,R
+ply2060,Ivan,Oblyakov,Russia,7/5/1998,CSKA Moskva,10,Midfielder,175,74,L
+ply2061,Baktiyor,Zaynutdinov,Kazakhstan,4/2/1998,CSKA Moskva,19,Midfielder,183,75,L
+ply2062,Saša,Zdjelar,Serbia,3/20/1995,CSKA Moskva,5,Midfielder,183,75,R
+ply2063,Fedor,Chalov,Russia,4/10/1998,CSKA Moskva,9,Forward,183,75,R
+ply2064,Adolfo,Gaich,Argentina,2/26/1999,CSKA Moskva,21,Forward,190,82,R
+ply2065,Egor,Ushakov,Russia,12/2/2002,CSKA Moskva,41,Forward,176,65,R
+ply2067,Anton,Zabolotny,Russia,6/13/1991,CSKA Moskva,91,Forward,191,84,R
+ply335,Denis,Boyko,Ukraine,1/29/1988,Dinamo Kiev,71,Goalkeeper,197,85,R
+ply336,Georgiy,Bushchan,Ukraine,5/31/1994,Dinamo Kiev,1,Goalkeeper,196,84,R
+ply338,Vladyslav,Kucheruk,Ukraine,2/14/1999,Dinamo Kiev,31,Goalkeeper,191,81,R
+ply342,Mykyta,Burda,Ukraine,3/24/1995,Dinamo Kiev,6,Defender,187,80,R
+ply343,Vladyslav,Dubinchak,Ukraine,7/1/1998,Dinamo Kiev,44,Defender,173,62,L
+ply344,Tomasz,Kędziora,Poland,6/11/1994,Dinamo Kiev,94,Defender,183,73,R
+ply345,Volodymyr,Kostevych,Ukraine,10/23/1992,Dinamo Kiev,21,Defender,174,62,L
+ply346,Mykyta,Kravchenko,Ukraine,6/14/1997,Dinamo Kiev,21,Defender,182,77,R
+ply348,Oleksandr,Syrota,Ukraine,6/11/2000,Dinamo Kiev,34,Defender,193,78,L
+ply349,Oleksandr,Tymchyk,Ukraine,1/20/1997,Dinamo Kiev,24,Defender,180,67,R
+ply351,Ilya,Zabarnyi,Ukraine,9/1/2002,Dinamo Kiev,25,Defender,186,81,R
+ply352,Oleksandr,Andriyevskyi,Ukraine,6/25/1994,Dinamo Kiev,18,Midfielder,179,75,L
+ply353,Vitaliy,Buyalskyi,Ukraine,1/6/1993,Dinamo Kiev,29,Midfielder,170,61,R
+ply355,Denys,Garmash,Ukraine,4/19/1990,Dinamo Kiev,19,Midfielder,186,72,R
+ply357,Oleksandr,Karavayev,Ukraine,6/2/1992,Dinamo Kiev,20,Midfielder,175,71,R
+ply360,Mykola,Shaparenko,Ukraine,10/4/1998,Dinamo Kiev,10,Midfielder,178,72,R
+ply361,Volodymyr,Shepelyev,Ukraine,6/1/1997,Dinamo Kiev,8,Midfielder,184,73,R
+ply362,Sergiy,Sydorchuk,Ukraine,5/2/1991,Dinamo Kiev,5,Midfielder,189,80,R
+ply364,Viktor,Tsygankov,Ukraine,11/15/1997,Dinamo Kiev,15,Midfielder,178,72,L
+ply367,Artem,Besedin,Ukraine,3/31/1996,Dinamo Kiev,41,Forward,185,76,R
+ply368,Vladyslav,Kabaev,Ukraine,9/1/1995,Dinamo Kiev,7,Forward,176,63,R
+ply369,Vladyslav,Kulach,Ukraine,5/7/1993,Dinamo Kiev,28,Forward,178,74,R
+ply371,Vladyslav,Supryaga,Ukraine,2/15/2000,Dinamo Kiev,17,Forward,185,75,R
+ply372,Vladyslav,Vanat,Ukraine,1/4/2002,Dinamo Kiev,11,Forward,182,69,L
+ply1593,Dominik,Livaković,Croatia,1/9/1995,Dinamo Zagreb,40,Goalkeeper,188,79,R
+ply1594,Ivan,Nevistić,Croatia,7/31/1998,Dinamo Zagreb,33,Goalkeeper,195,88,R
+ply1595,Danijel,Zagorac,Croatia,2/7/1987,Dinamo Zagreb,1,Goalkeeper,186,80,R
+ply1596,Emir,Dilaver,Austria,5/7/1991,Dinamo Zagreb,66,Defender,184,82,R
+ply1598,Rasmus,Lauritsen,Denmark,2/27/1996,Dinamo Zagreb,6,Defender,188,78,R
+ply1599,Sadegh,Moharrami,Iran,3/1/1996,Dinamo Zagreb,2,Defender,174,71,R
+ply1600,Dino,Perić,Croatia,7/12/1994,Dinamo Zagreb,55,Defender,197,84,L
+ply1601,Stefan,Ristovski,North Macedonia,2/12/1992,Dinamo Zagreb,13,Defender,180,72,R
+ply1602,Daniel,Štefulj,Croatia,11/8/1999,Dinamo Zagreb,3,Defender,186,77,L
+ply1603,Boško,Šutalo,Croatia,1/1/2000,Dinamo Zagreb,4,Defender,188,81,R
+ply1604,Josip,Šutalo,Croatia,2/28/2000,Dinamo Zagreb,37,Defender,184,82,R
+ply1605,Kévin,Théophile-Catherine,Martinique,10/28/1989,Dinamo Zagreb,28,Defender,183,86,R
+ply1606,Arijan,Ademi,North Macedonia,5/29/1991,Dinamo Zagreb,5,Midfielder,185,79,R
+ply1608,Marko,Bulat,Croatia,9/26/2001,Dinamo Zagreb,31,Midfielder,178,68,R
+ply1609,Marko,Đira,Croatia,5/5/1999,Dinamo Zagreb,36,Midfielder,171,69,L
+ply1610,Luka,Ivanušec,Croatia,11/26/1998,Dinamo Zagreb,7,Midfielder,175,76,R
+ply1611,Robert,Ljubičić,Austria,7/14/1999,Dinamo Zagreb,14,Midfielder,178,75,L
+ply1612,Josip,Mišić,Croatia,6/28/1994,Dinamo Zagreb,27,Midfielder,187,71,R
+ply1614,Petar,Bočkaj,Croatia,7/23/1996,Dinamo Zagreb,12,Forward,179,75,L
+ply1615,Josip,Drmić,Switzerland,8/8/1992,Dinamo Zagreb,18,Forward,183,81,R
+ply1616,Mahir,Emreli,Azerbaijan,7/1/1997,Dinamo Zagreb,11,Forward,187,78,L
+ply1617,Antonio,Marin,Croatia,1/9/2001,Dinamo Zagreb,20,Forward,182,78,R
+ply1618,Luka,Menalo,Bosnia-Herzegovina,7/22/1996,Dinamo Zagreb,70,Forward,181,73,R
+ply1620,Bruno,Petković,Croatia,9/16/1994,Dinamo Zagreb,9,Forward,193,88,R
+ply1622,Dario,Špikić,Croatia,3/22/1999,Dinamo Zagreb,77,Forward,183,79,R
+ply374,Iñaki,Peña,Spain,3/2/1999,FC Barcelona,26,Goalkeeper,184,78,R
+ply375,Marc-André ter,Stegen,Germany,4/30/1992,FC Barcelona,1,Goalkeeper,187,85,R
+ply376,Álex,Baldé,Spain,10/18/2003,FC Barcelona,28,Defender,175,69,L
+ply377,Ronald,Araújo,Uruguay,3/7/1999,FC Barcelona,4,Defender,188,79,R
+ply378,Andreas,Christensen,Denmark,4/10/1996,FC Barcelona,15,Defender,187,78,R
+ply379,Eric,García,Spain,1/9/2001,FC Barcelona,24,Defender,182,76,R
+ply380,Héctor,Bellerín,Spain,3/19/1995,FC Barcelona,2,Defender,177,74,R
+ply381,Jordi,Alba,Spain,3/21/1989,FC Barcelona,18,Defender,170,68,L
+ply382,Jules,Koundé,France,11/12/1998,FC Barcelona,23,Defender,178,70,R
+ply383,Marcos,Alonso,Spain,12/28/1990,FC Barcelona,17,Defender,188,85,L
+ply386,Frenkie de,Jong,Netherlands,5/12/1997,FC Barcelona,21,Midfielder,180,74,R
+ply388,Franck,Kessié,Ivory Coast,12/19/1996,FC Barcelona,19,Midfielder,183,76,R
+ply389,Marc,Casadó,Spain,9/14/2003,FC Barcelona,29,Midfielder,172,66,R
+ply392,Sergi,Roberto,Spain,2/7/1992,FC Barcelona,20,Midfielder,178,68,R
+ply394,Memphis,Depay,Netherlands,2/13/1994,FC Barcelona,14,Forward,176,78,R
+ply395,Ansu,Fati,Spain,10/31/2002,FC Barcelona,10,Forward,178,66,R
+ply396,Ferrán,Torres,Spain,2/29/2000,FC Barcelona,11,Forward,184,77,R
+ply398,Robert,Lewandowski,Poland,8/21/1988,FC Barcelona,9,Forward,185,81,R
+ply2279,Nils De,Mol,Switzerland,5/3/2001,FC Basel,16,Goalkeeper,183,84,R
+ply2280,Mirko,Salvi,Switzerland,2/14/1994,FC Basel,13,Goalkeeper,188,82,R
+ply2281,Kasim,Adams,Ghana,6/22/1995,FC Basel,15,Defender,190,86,R
+ply2282,Arnau,Comas,Spain,4/11/2000,FC Basel,4,Defender,191,83,R
+ply2284,Noah,Katterbach,Germany,4/13/2001,FC Basel,3,Defender,180,73,L
+ply2285,Michael,Lang,Switzerland,2/8/1991,FC Basel,5,Defender,185,79,R
+ply2286,Andy,Pelmard,France,3/12/2000,FC Basel,21,Defender,180,68,R
+ply2287,Sergio,López,Spain,4/8/1999,FC Basel,22,Defender,179,70,R
+ply2288,Hugo,Vogel,France,1/4/2004,FC Basel,28,Defender,177,74,L
+ply2289,Wouter,Burger,Netherlands,2/16/2001,FC Basel,23,Midfielder,190,83,L
+ply2291,Andy,Diouf,France,5/17/2003,FC Basel,8,Midfielder,181,68,L
+ply2292,Emmanuel,Essiam,Ghana,12/19/2003,FC Basel,18,Midfielder,183,72,R
+ply2293,Fabian,Frei,Switzerland,1/8/1989,FC Basel,20,Midfielder,183,80,R
+ply2294,Sayfallah,Ltaief,Switzerland,4/22/2000,FC Basel,42,Midfielder,178,77,R
+ply2295,Yannick,Marchand,Switzerland,2/9/2000,FC Basel,38,Midfielder,183,70,R
+ply2296,Taulant,Xhaka,Albania,3/28/1991,FC Basel,34,Midfielder,172,72,R
+ply2298,Jean-Kévin,Augustin,France,6/16/1997,FC Basel,10,Forward,180,80,R
+ply2300,Anton,Kade,Germany,1/17/2004,FC Basel,30,Forward,183,62,R
+ply2302,Liam,Millar,Canada,9/27/1999,FC Basel,7,Forward,181,75,R
+ply2303,Dan,Ndoye,Switzerland,10/25/2000,FC Basel,27,Forward,184,78,R
+ply2304,Kaly,Sène,Senegal,5/28/2001,FC Basel,26,Forward,180,72,R
+ply2305,Ádám,Szalai,Hungary,12/9/1987,FC Basel,11,Forward,193,93,R
+ply2306,Tician,Tushi,Switzerland,4/2/2001,FC Basel,24,Forward,180,77,R
+ply2307,Andi,Zeqiri,Switzerland,6/22/1999,FC Basel,17,Forward,185,80,L
+ply2562,Kamil,Grabara,Poland,1/8/1999,FC København,1,Goalkeeper,195,80,R
+ply2563,Kalle,Johnsson,Sweden,1/28/1990,FC København,21,Goalkeeper,188,84,R
+ply2564,Mathew,Ryan,Australia,4/8/1992,FC København,51,Goalkeeper,184,82,R
+ply2565,Peter,Ankersen,Denmark,9/22/1990,FC København,22,Defender,180,73,R
+ply2566,Nicolai,Boilesen,Denmark,2/16/1992,FC København,20,Defender,186,75,L
+ply2567,Kevin,Diks,Netherlands,10/6/1996,FC København,2,Defender,182,78,R
+ply2569,Davit,Khotcholava,Georgia,2/8/1993,FC København,5,Defender,192,80,R
+ply2572,Christian,Sørensen,Denmark,8/6/1992,FC København,6,Defender,179,74,L
+ply2573,Denis,Vavro,Slovakia,4/10/1996,FC København,3,Defender,189,81,R
+ply2576,Rasmus,Falk,Denmark,1/15/1992,FC København,33,Midfielder,177,65,R
+ply2579,Lukas,Lerager,Denmark,7/12/1993,FC København,12,Midfielder,188,80,R
+ply2580,Paul,Mukairu,Nigeria,1/18/2000,FC København,17,Midfielder,182,72,R
+ply2583,Khouma,Babacar,Senegal,3/17/1993,FC København,11,Forward,185,85,R
+ply2584,Andreas,Cornelius,Denmark,3/16/1993,FC København,14,Forward,195,91,L
+ply2585,Mohamed,Daramy,Denmark,1/7/2002,FC København,15,Forward,180,71,R
+ply2586,Mamoudou,Karamoko,France,9/8/1999,FC København,29,Forward,188,88,L
+ply1158,Jonas,Lössl,Denmark,2/1/1989,FC Midtjylland,1,Goalkeeper,195,89,R
+ply1161,Joel,Andersson,Sweden,11/11/1996,FC Midtjylland,6,Defender,178,68,R
+ply1162,Henrik,Dalsgaard,Denmark,7/27/1989,FC Midtjylland,14,Defender,192,81,R
+ply1163,Nikolas,Dyhr,Denmark,6/18/2001,FC Midtjylland,44,Defender,177,60,L
+ply1164,Stefan,Gartenmann,Denmark,2/2/1997,FC Midtjylland,4,Defender,185,75,R
+ply1166,Pablo,Ortíz,Colombia,6/8/2000,FC Midtjylland,26,Defender,190,70,L
+ply1168,Erik,Sviatchenko,Denmark,10/4/1991,FC Midtjylland,28,Defender,184,82,R
+ply1170,Mads,Thychosen,Denmark,6/27/1997,FC Midtjylland,17,Defender,178,65,R
+ply1173,Edward,Chilufya,Zambia,9/17/1999,FC Midtjylland,18,Midfielder,171,65,R
+ply1178,Emiliano,Martínez,Uruguay,8/17/1999,FC Midtjylland,5,Midfielder,184,64,R
+ply1179,Kristoffer,Olsson,Sweden,6/30/1995,FC Midtjylland,8,Midfielder,178,70,R
+ply1180,Pione,Sisto,Denmark,2/4/1995,FC Midtjylland,7,Midfielder,171,64,R
+ply1181,Oliver,Sørensen,Denmark,3/10/2002,FC Midtjylland,24,Midfielder,184,78,L
+ply1182,Anders,Dreyer,Denmark,5/2/1998,FC Midtjylland,36,Forward,174,69,L
+ply1183,Júnior,Brumado,Brazil,5/15/1999,FC Midtjylland,74,Forward,190,88,R
+ply1184,Sory,Kaba,Guinea,7/28/1995,FC Midtjylland,9,Forward,190,80,R
+ply401,Cláudio,Ramos,Portugal,11/16/1991,FC Porto,14,Goalkeeper,183,83,R
+ply402,Diogo,Costa,Portugal,9/19/1999,FC Porto,99,Goalkeeper,186,80,R
+ply404,David,Carmo,Portugal,7/19/1999,FC Porto,4,Defender,196,89,L
+ply405,Fábio,Cardoso,Portugal,4/19/1994,FC Porto,2,Defender,187,79,R
+ply409,João,Mendes,Portugal,4/13/2000,FC Porto,55,Defender,179,66,L
+ply412,Romain,Correia,Portugal,9/6/1999,FC Porto,44,Defender,187,78,R
+ply413,Zaidu,Sanusi,Nigeria,6/13/1997,FC Porto,12,Defender,182,71,L
+ply415,Wilson,Manafá,Portugal,7/23/1994,FC Porto,18,Defender,177,69,R
+ply416,Zé,Pedro,Portugal,6/6/1997,FC Porto,97,Defender,187,75,R
+ply417,André,Franco,Portugal,4/12/1998,FC Porto,20,Midfielder,177,70,L
+ply419,Bruno,Costa,Portugal,4/19/1997,FC Porto,28,Midfielder,174,65,R
+ply420,Stephen,Eustáquio,Canada,12/21/1996,FC Porto,46,Midfielder,177,68,R
+ply421,Marko,Grujić,Serbia,4/13/1996,FC Porto,16,Midfielder,191,86,R
+ply424,Mateus,Uribe,Colombia,3/21/1991,FC Porto,8,Midfielder,182,76,R
+ply426,Fernando,Andrade,Brazil,1/8/1993,FC Porto,38,Forward,182,79,R
+ply427,Gabriel,Veron,Brazil,9/3/2002,FC Porto,7,Forward,176,75,R
+ply429,Gonçalo,Borges,Portugal,3/29/2001,FC Porto,70,Forward,184,76,R
+ply430,Danny,Loader,England,8/28/2000,FC Porto,19,Forward,182,74,R
+ply431,Rodrigo,Conceição,Portugal,1/2/2000,FC Porto,17,Forward,175,65,R
+ply432,Mehdi,Taremi,Iran,7/18/1992,FC Porto,9,Forward,187,82,R
+ply433,Toni,Martínez,Spain,6/30/1997,FC Porto,29,Forward,187,84,R
+ply2068,Ralf,Fährmann,Germany,9/27/1988,FC Schalke 04,1,Goalkeeper,197,98,R
+ply2070,Michael,Langer,Austria,1/6/1985,FC Schalke 04,34,Goalkeeper,195,93,R
+ply2071,Alexander,Schwolow,Germany,6/2/1992,FC Schalke 04,13,Goalkeeper,190,84,R
+ply2072,Cédric,Brunner,Switzerland,2/17/1994,FC Schalke 04,27,Defender,180,75,R
+ply2073,Ibrahima,Cissé,France,2/15/2001,FC Schalke 04,22,Defender,196,84,R
+ply2074,Leo,Greiml,Austria,7/3/2001,FC Schalke 04,3,Defender,186,77,R
+ply2077,Thomas,Ouwejan,Netherlands,9/30/1996,FC Schalke 04,2,Defender,183,76,L
+ply2078,Sepp van den,Berg,Netherlands,12/20/2001,FC Schalke 04,5,Defender,189,78,R
+ply2079,Maya,Yoshida,Japan,8/24/1988,FC Schalke 04,4,Defender,189,79,R
+ply2080,Mehmet-Can,Aydın,Germany,2/9/2002,FC Schalke 04,23,Midfielder,179,75,R
+ply2082,Dominick,Drexler,Germany,5/26/1990,FC Schalke 04,24,Midfielder,183,71,R
+ply2084,Alex,Král,Czech Republic,5/19/1998,FC Schalke 04,30,Midfielder,187,80,R
+ply2085,Tom,Krauß,Germany,6/22/2001,FC Schalke 04,6,Midfielder,182,72,R
+ply2086,Danny,Latza,Germany,12/7/1989,FC Schalke 04,8,Midfielder,179,76,R
+ply2087,Tobias,Mohr,Germany,8/24/1995,FC Schalke 04,29,Midfielder,183,78,L
+ply2088,Florent,Mollet,France,11/19/1991,FC Schalke 04,20,Midfielder,174,67,R
+ply2089,Rodrigo,Zalazar,Uruguay,8/12/1999,FC Schalke 04,10,Midfielder,178,72,R
+ply2090,Marius,Bülter,Germany,3/29/1993,FC Schalke 04,11,Forward,190,85,R
+ply2091,Kenan,Karaman,Turkey,3/5/1994,FC Schalke 04,19,Forward,189,83,R
+ply2092,Jordan,Larsson,Sweden,6/20/1997,FC Schalke 04,7,Forward,175,69,L
+ply2093,Sebastian,Polter,Germany,4/1/1991,FC Schalke 04,40,Forward,192,94,R
+ply2095,Simon,Terodde,Germany,3/2/1988,FC Schalke 04,9,Forward,192,87,R
+ply436,Dumitru,Celeadnic,Moldova,4/23/1992,FC Sheriff,1,Goalkeeper,192,87,L
+ply438,Maksim,Koval,Ukraine,12/9/1992,FC Sheriff,35,Goalkeeper,188,87,R
+ply439,Serghei,Paşcenco,Moldova,12/18/1982,FC Sheriff,33,Goalkeeper,185,70,R
+ply441,Stefanos,Evangelou,Greece,5/12/1998,FC Sheriff,41,Defender,185,75,R
+ply445,Keston,Julien,Trinidad & Tobago,10/26/1998,FC Sheriff,16,Defender,181,79,L
+ply446,Gaby,Kiki,Cameroon,2/15/1995,FC Sheriff,15,Defender,194,81,R
+ply447,Patrick,Kpozo,Ghana,7/15/1997,FC Sheriff,2,Defender,180,77,L
+ply448,Stjepan,Radeljić,Bosnia-Herzegovina,9/5/1997,FC Sheriff,6,Defender,198,84,L
+ply449,Renan,Guedes,Brazil,1/19/1998,FC Sheriff,42,Defender,177,69,R
+ply450,Armel,Zohouri,Ivory Coast,4/5/2001,FC Sheriff,20,Defender,176,69,R
+ply451,Edmund,Addo,Ghana,5/17/2000,FC Sheriff,21,Midfielder,178,76,R
+ply452,Steve,Ambri,Guinea-Bissau,8/12/1997,FC Sheriff,70,Midfielder,178,71,L
+ply453,Cédric,Badolo,Burkina Faso,11/4/1998,FC Sheriff,10,Midfielder,172,68,R
+ply454,Giannis,Botos,Greece,12/20/2000,FC Sheriff,30,Midfielder,172,69,R
+ply463,Iyayi,Atiemwen,Nigeria,1/24/1996,FC Sheriff,80,Forward,180,76,R
+ply464,Felipe,Vizeu,Brazil,3/12/1997,FC Sheriff,11,Forward,184,83,L
+ply465,Abou,Ouattara,Burkina Faso,12/26/1999,FC Sheriff,7,Forward,177,70,R
+ply1188,Ádám,Bogdán,Hungary,9/27/1987,Ferencvárosi TC,1,Goalkeeper,194,92,R
+ply1189,Dénes,Dibusz,Hungary,11/16/1990,Ferencvárosi TC,90,Goalkeeper,188,81,R
+ply1193,Gergő,Szécsi,Hungary,2/7/1989,Ferencvárosi TC,29,Goalkeeper,185,83,R
+ply1194,Endre,Botka,Hungary,8/25/1994,Ferencvárosi TC,21,Defender,178,77,R
+ply1195,Eldar,Čivić,Bosnia-Herzegovina,5/28/1996,Ferencvárosi TC,17,Defender,182,74,L
+ply1196,Mats,Knoester,Netherlands,11/19/1998,Ferencvárosi TC,4,Defender,186,77,L
+ply1198,Samy,Mmaee,Morocco,9/8/1996,Ferencvárosi TC,3,Defender,188,80,R
+ply1201,Rasmus,Thelander,Denmark,7/9/1991,Ferencvárosi TC,25,Defender,191,87,R
+ply1202,Henry,Wingo,USA,10/4/1995,Ferencvárosi TC,31,Defender,183,77,R
+ply1203,Muhamed,Bešić,Bosnia-Herzegovina,9/10/1992,Ferencvárosi TC,5,Midfielder,180,75,R
+ply1204,Anderson,Esiti,Nigeria,5/24/1994,Ferencvárosi TC,13,Midfielder,189,82,R
+ply1205,Amer,Gojak,Bosnia-Herzegovina,2/13/1997,Ferencvárosi TC,14,Midfielder,184,78,R
+ply1207,Aïssa,Laïdouni,France,12/13/1996,Ferencvárosi TC,93,Midfielder,183,75,R
+ply1209,Xavier,Mercier,France,7/25/1989,Ferencvárosi TC,7,Midfielder,172,71,R
+ply1210,Dávid,Sigér,Hungary,11/30/1990,Ferencvárosi TC,18,Midfielder,175,69,R
+ply1211,Bálint,Vécsei,Hungary,7/13/1993,Ferencvárosi TC,19,Midfielder,185,82,L
+ply1212,Kristoffer,Zachariassen,Norway,1/27/1994,Ferencvárosi TC,16,Midfielder,180,74,R
+ply1213,Carlos,Auzqui,Argentina,3/16/1991,Ferencvárosi TC,28,Forward,180,72,R
+ply1214,Franck,Boli,Ivory Coast,12/7/1993,Ferencvárosi TC,70,Forward,180,77,R
+ply1217,Ryan,Mmaee,Morocco,11/1/1997,Ferencvárosi TC,8,Forward,184,82,R
+ply1218,Tokmac,Nguen,Norway,10/20/1993,Ferencvárosi TC,10,Forward,174,68,R
+ply2308,Justin,Bijlow,Netherlands,1/22/1998,Feyenoord,1,Goalkeeper,188,76,R
+ply2309,Ofir,Marciano,Israel,10/7/1989,Feyenoord,21,Goalkeeper,193,87,R
+ply2311,Timon,Wellenreuther,Germany,12/3/1995,Feyenoord,22,Goalkeeper,188,80,R
+ply2313,Fredrik,Bjørkan,Norway,8/21/1998,Feyenoord,5,Defender,180,74,L
+ply2314,Lutsharel,Geertruida,Netherlands,7/18/2000,Feyenoord,4,Defender,184,69,R
+ply2315,Dávid,Hancko,Slovakia,12/13/1997,Feyenoord,33,Defender,188,79,L
+ply2317,Marcos,López,Peru,11/20/1999,Feyenoord,15,Defender,178,67,L
+ply2318,Marcus,Pedersen,Norway,7/16/2000,Feyenoord,2,Defender,183,76,R
+ply2319,Jacob,Rasmussen,Denmark,5/28/1997,Feyenoord,6,Defender,190,81,L
+ply2320,Gernot,Trauner,Austria,3/25/1992,Feyenoord,18,Defender,183,82,R
+ply2321,Ezequiel,Bullaude,Argentina,10/26/2000,Feyenoord,30,Midfielder,184,71,R
+ply2322,Orkun,Kökçü,Turkey,12/29/2000,Feyenoord,10,Midfielder,175,67,R
+ply2324,Sebastian,Szymański,Poland,5/10/1999,Feyenoord,17,Midfielder,174,60,L
+ply2326,Quinten,Timber,Netherlands,6/17/2001,Feyenoord,8,Midfielder,177,71,R
+ply2329,Javairô,Dilrosun,Netherlands,6/22/1998,Feyenoord,11,Forward,174,74,L
+ply2330,Santiago,Giménez,Mexico,4/18/2001,Feyenoord,29,Forward,183,69,L
+ply2332,Alireza,Jahanbakhsh,Iran,8/11/1993,Feyenoord,7,Forward,180,78,R
+ply2333,Patrik,Wålemark,Sweden,10/14/2001,Feyenoord,23,Forward,184,75,L
+ply1225,Stanislav,Agkatsev,Russia,1/9/2002,FK Krasnodar,1,Goalkeeper,189,82,R
+ply1226,Matvey,Safonov,Russia,2/25/1999,FK Krasnodar,39,Goalkeeper,192,82,R
+ply1227,Mikhail,Shtepa,Russia,3/19/2003,FK Krasnodar,73,Goalkeeper,183,62,R
+ply1228,Sergey,Borodin,Russia,1/30/1999,FK Krasnodar,44,Defender,187,77,L
+ply1229,Oleg,Isaenko,Russia,1/31/2000,FK Krasnodar,48,Defender,166,62,L
+ply1230,Kaio,Pantaleão,Brazil,9/8/1995,FK Krasnodar,31,Defender,183,76,R
+ply1231,Vyacheslav,Litvinov,Russia,4/1/2001,FK Krasnodar,84,Defender,189,73,R
+ply1232,Sergey,Petrov,Russia,1/2/1991,FK Krasnodar,98,Defender,175,71,R
+ply1233,Dmitriy,Pivovarov,Russia,3/21/2000,FK Krasnodar,32,Defender,179,74,L
+ply1234,Cristian,Ramírez,Ecuador,8/12/1994,FK Krasnodar,6,Defender,174,69,L
+ply1235,Egor,Sorokin,Russia,11/4/1995,FK Krasnodar,80,Defender,189,81,L
+ply1239,Ilzat,Akhmetov,Russia,12/31/1997,FK Krasnodar,7,Midfielder,173,65,R
+ply1240,Mihajlo,Banjac,Serbia,11/10/1999,FK Krasnodar,14,Midfielder,186,74,L
+ply1241,Aleksandr,Chernikov,Russia,2/1/2000,FK Krasnodar,8,Midfielder,183,74,R
+ply1242,João,Batxi,Portugal,5/1/1998,FK Krasnodar,19,Midfielder,174,64,R
+ply1244,David,Kokoev,Russia,8/29/2002,FK Krasnodar,38,Midfielder,178,58,R
+ply1245,Dmitriy,Kratkov,Russia,1/15/2002,FK Krasnodar,26,Midfielder,175,66,R
+ply1246,Nikita,Krivtsov,Russia,8/18/2002,FK Krasnodar,88,Midfielder,188,83,R
+ply1247,Aleks,Matsukatov,Russia,1/11/1999,FK Krasnodar,15,Midfielder,180,78,R
+ply1249,Eduard,Spertsyan,Armenia,6/7/2000,FK Krasnodar,10,Midfielder,178,66,R
+ply1250,Vyacheslav,Yakimov,Russia,1/5/1998,FK Krasnodar,23,Midfielder,178,69,R
+ply1251,Ruslan,Apekov,Russia,6/8/2000,FK Krasnodar,92,Forward,172,63,R
+ply1252,Jhon,Córdoba,Colombia,5/11/1993,FK Krasnodar,9,Forward,188,85,R
+ply1253,Aleksey,Ionov,Russia,2/18/1989,FK Krasnodar,11,Forward,177,69,R
+ply1254,Danil,Karpov,Russia,6/28/1999,FK Krasnodar,21,Forward,179,75,R
+ply1258,Maksim,Kutovoi,Russia,7/1/2001,FK Krasnodar,67,Forward,187,74,R
+ply1259,Irakliy,Manelov,Russia,9/19/2002,FK Krasnodar,69,Forward,173,69,R
+ply1261,Olakunle,Olusegun,Nigeria,4/23/2002,FK Krasnodar,40,Forward,170,70,R
+ply2590,Nikita,Medvedev,Russia,12/17/1994,FK Rostov,1,Goalkeeper,192,80,R
+ply2591,Ruslan,Murtazov,Russia,3/11/2003,FK Rostov,68,Goalkeeper,187,75,R
+ply2592,Sergey,Pesyakov,Russia,12/16/1988,FK Rostov,30,Goalkeeper,199,90,R
+ply2593,Mikhail,Tsulaya,Russia,2/8/2005,FK Rostov,78,Goalkeeper,190,80,R
+ply2594,Evgeniy,Chernov,Russia,10/23/1992,FK Rostov,28,Defender,180,73,L
+ply2595,Konstantin,Kovalev,Russia,1/14/2000,FK Rostov,24,Defender,178,69,R
+ply2596,Andrey,Langovich,Russia,5/28/2003,FK Rostov,87,Defender,180,70,R
+ply2597,Viktor,Melekhin,Russia,12/16/2003,FK Rostov,92,Defender,180,70,R
+ply2598,Aleksandr,Mukhin,Russia,4/29/2002,FK Rostov,29,Defender,185,73,L
+ply2599,Maksim,Osipenko,Russia,5/16/1994,FK Rostov,55,Defender,190,80,R
+ply2600,Nikolay,Poyarkov,Russia,10/16/1999,FK Rostov,71,Defender,180,71,L
+ply2601,Danila,Prokhin,Russia,5/24/2001,FK Rostov,18,Defender,187,74,R
+ply2602,Aleksandr,Silyanov,Russia,2/17/2001,FK Rostov,45,Defender,185,81,R
+ply2604,Denis,Terentyev,Russia,8/13/1992,FK Rostov,5,Defender,180,73,R
+ply2605,Khoren,Bairamyan,Armenia,1/7/1992,FK Rostov,19,Midfielder,169,63,R
+ply2606,Danil,Glebov,Russia,11/3/1999,FK Rostov,15,Midfielder,178,68,R
+ply2607,Pavel,Gorelov,Russia,1/22/2003,FK Rostov,60,Midfielder,176,65,R
+ply2609,Aleksey,Mironov,Russia,1/1/2000,FK Rostov,8,Midfielder,175,70,R
+ply2610,Aleksandr,Selyava,Belarus,5/17/1992,FK Rostov,38,Midfielder,180,73,R
+ply2611,Daniil,Utkin,Russia,10/12/1999,FK Rostov,47,Midfielder,183,72,L
+ply2612,Egor,Golenkov,Russia,7/7/1999,FK Rostov,69,Forward,189,82,R
+ply2613,Nikolay,Komlichenko,Russia,6/29/1995,FK Rostov,27,Forward,193,91,R
+ply2614,Stepan,Melnikov,Russia,4/25/2002,FK Rostov,77,Forward,180,69,L
+ply2616,Dmitriy,Poloz,Russia,7/12/1991,FK Rostov,7,Forward,183,74,R
+ply2617,Kirill,Shchetinin,Russia,1/17/2002,FK Rostov,88,Forward,178,70,R
+ply2619,Roman,Tugarev,Russia,7/22/1998,FK Rostov,23,Forward,170,63,R
+ply1623,İsmail,Çipe,Turkey,1/5/1995,Galatasaray,13,Goalkeeper,197,85,R
+ply1624,Okan,Koçuk,Turkey,7/27/1995,Galatasaray,34,Goalkeeper,187,78,R
+ply1625,Fernando,Muslera,Uruguay,6/16/1986,Galatasaray,1,Goalkeeper,190,74,R
+ply1628,Abdülkerim,Bardakçı,Turkey,9/7/1994,Galatasaray,42,Defender,184,81,L
+ply1629,Emin,Bayram,Turkey,4/2/2003,Galatasaray,40,Defender,186,71,R
+ply1630,Sacha,Boey,Cameroon,9/13/2000,Galatasaray,93,Defender,178,70,R
+ply1632,Léo,Dubois,France,9/14/1994,Galatasaray,2,Defender,178,65,R
+ply1633,Gökay,Güney,Turkey,5/19/1999,Galatasaray,46,Defender,180,74,R
+ply1634,Kazımcan,Karataş,Turkey,1/16/2003,Galatasaray,88,Defender,182,74,L
+ply1635,Victor,Nelsson,Denmark,10/14/1998,Galatasaray,25,Defender,185,74,R
+ply1637,Emre,Taşdemir,Turkey,8/8/1995,Galatasaray,26,Defender,176,70,L
+ply1638,Patrick van,Aanholt,Netherlands,8/29/1990,Galatasaray,3,Defender,176,73,L
+ply1639,Yunus,Akgün,Turkey,7/7/2000,Galatasaray,11,Midfielder,173,65,L
+ply1642,Berkan,Kutlu,Turkey,1/25/1998,Galatasaray,22,Midfielder,186,77,L
+ply1644,Fredrik,Midtsjø,Norway,8/11/1993,Galatasaray,6,Midfielder,176,70,R
+ply1645,Lucas,Torreira,Uruguay,2/11/1996,Galatasaray,5,Midfielder,166,64,R
+ply1646,Kerem,Aktürkoğlu,Turkey,10/21/1998,Galatasaray,7,Forward,173,71,R
+ply1648,Bafétimbi,Gomis,France,8/6/1985,Galatasaray,18,Forward,184,77,R
+ply1650,Dries,Mertens,Belgium,5/6/1987,Galatasaray,10,Forward,169,61,R
+ply1652,Haris,Seferović,Switzerland,2/22/1992,Galatasaray,9,Forward,186,83,L
+ply1653,Barış,Yılmaz,Turkey,5/23/2000,Galatasaray,53,Forward,186,75,R
+ply470,Alex,Cordaz,Italy,1/1/1983,Inter,21,Goalkeeper,188,83,R
+ply472,Samir,Handanovič,Slovenia,7/14/1984,Inter,1,Goalkeeper,193,82,R
+ply473,André,Onana,Cameroon,4/2/1996,Inter,24,Goalkeeper,190,93,R
+ply474,Francesco,Acerbi,Italy,2/10/1988,Inter,15,Defender,192,90,L
+ply475,Alessandro,Bastoni,Italy,4/13/1999,Inter,95,Defender,190,75,L
+ply476,Raoul,Bellanova,Italy,5/17/2000,Inter,12,Defender,188,78,R
+ply477,Danilo,D'Ambrosio,Italy,9/9/1988,Inter,33,Defender,180,75,R
+ply479,Matteo,Darmian,Italy,12/2/1989,Inter,36,Defender,182,70,R
+ply480,Stefan de,Vrij,Netherlands,2/5/1992,Inter,6,Defender,189,78,R
+ply481,Federico,Dimarco,Italy,11/10/1997,Inter,32,Defender,175,75,L
+ply482,Denzel,Dumfries,Netherlands,4/18/1996,Inter,2,Defender,189,81,R
+ply484,Milan,Škriniar,Slovakia,2/11/1995,Inter,37,Defender,188,82,R
+ply485,Mattia,Zanotti,Italy,1/11/2003,Inter,46,Defender,177,65,R
+ply486,Kristjan,Asllani,Albania,3/9/2002,Inter,14,Midfielder,175,68,R
+ply487,Nicolò,Barella,Italy,2/7/1997,Inter,23,Midfielder,172,68,R
+ply489,Hakan,Çalhanoğlu,Turkey,2/8/1994,Inter,20,Midfielder,178,76,R
+ply491,Roberto,Gagliardini,Italy,4/7/1994,Inter,5,Midfielder,188,77,R
+ply493,Robin,Gosens,Germany,7/5/1994,Inter,8,Midfielder,184,76,L
+ply496,Joaquín,Correa,Argentina,8/13/1994,Inter,11,Forward,188,75,R
+ply497,Edin,Džeko,Bosnia-Herzegovina,3/17/1986,Inter,9,Forward,193,80,R
+ply498,Romelu,Lukaku,Belgium,5/13/1993,Inter,90,Forward,192,93,L
+ply499,Lautaro,Martínez,Argentina,8/22/1997,Inter,10,Forward,174,72,R
+ply1263,Volkan,Babacan,Turkey,8/11/1988,İstanbul Başakşehir,1,Goalkeeper,192,86,R
+ply1266,Alexandru,Epureanu,Moldova,9/27/1986,İstanbul Başakşehir,6,Defender,189,76,L
+ply1267,Junior,Caiçara,Brazil,4/27/1989,İstanbul Başakşehir,80,Defender,173,70,R
+ply1268,Hasan Ali,Kaldırım,Turkey,12/9/1989,İstanbul Başakşehir,3,Defender,183,75,L
+ply1271,Léo,Duarte,Brazil,7/17/1996,İstanbul Başakşehir,5,Defender,183,83,R
+ply1272,Lucas,Lima,Brazil,10/10/1991,İstanbul Başakşehir,60,Defender,179,72,L
+ply1273,Youssouf,Ndayishimiye,Burundi,10/27/1998,İstanbul Başakşehir,55,Defender,183,76,R
+ply1275,Şener,Özbayraklı,Turkey,1/23/1990,İstanbul Başakşehir,2,Defender,171,71,R
+ply1276,Ömer,Şahiner,Turkey,1/2/1992,İstanbul Başakşehir,42,Defender,175,70,R
+ply1277,Ahmed,Touba,Algeria,3/13/1998,İstanbul Başakşehir,59,Defender,190,75,L
+ply1279,Danijel,Aleksić,Serbia,4/30/1991,İstanbul Başakşehir,8,Midfielder,182,75,L
+ply1282,Lucas,Biglia,Argentina,1/30/1986,İstanbul Başakşehir,20,Midfielder,178,63,R
+ply1284,Berkay,Özcan,Turkey,2/15/1998,İstanbul Başakşehir,19,Midfielder,180,79,R
+ply1285,Mesut,Özil,Germany,10/15/1988,İstanbul Başakşehir,10,Midfielder,180,71,L
+ply1287,Deniz,Türüç,Turkey,1/29/1993,İstanbul Başakşehir,23,Midfielder,177,72,L
+ply1288,Muhammet,Arslantaş,Turkey,1/27/2001,İstanbul Başakşehir,34,Forward,188,86,R
+ply1290,Mounir,Chouiar,France,1/23/1999,İstanbul Başakşehir,11,Forward,177,77,R
+ply1291,Serdar,Gürler,Turkey,9/14/1991,İstanbul Başakşehir,7,Forward,175,65,R
+ply1294,Stefano,Okaka,Italy,8/9/1989,İstanbul Başakşehir,77,Forward,186,82,R
+ply1295,Patryk,Szysz,Poland,4/1/1998,İstanbul Başakşehir,18,Forward,177,70,R
+ply501,Giovanni,Garofani,Italy,10/20/2002,Juventus,41,Goalkeeper,188,79,R
+ply502,Mattia,Perin,Italy,11/10/1992,Juventus,36,Goalkeeper,188,77,R
+ply503,Carlo,Pinsoglio,Italy,3/16/1990,Juventus,23,Goalkeeper,194,85,L
+ply504,Wojciech,Szczęsny,Poland,4/18/1990,Juventus,1,Goalkeeper,195,90,R
+ply505,Alex,Sandro,Brazil,1/26/1991,Juventus,12,Defender,180,80,L
+ply507,Leonardo,Bonucci,Italy,5/1/1987,Juventus,19,Defender,190,85,R
+ply509,Juan,Cuadrado,Colombia,5/26/1988,Juventus,11,Defender,176,66,R
+ply511,Mattia De,Sciglio,Italy,10/20/1992,Juventus,2,Defender,182,78,R
+ply512,Federico,Gatti,Italy,6/24/1998,Juventus,15,Defender,190,84,R
+ply513,Daniele,Rugani,Italy,7/29/1994,Juventus,24,Defender,190,84,R
+ply514,Enzo,Barrenechea,Argentina,5/22/2001,Juventus,45,Midfielder,186,81,L
+ply515,Nicolò,Fagioli,Italy,2/12/2001,Juventus,44,Midfielder,178,70,R
+ply516,Samuel,Iling,England,10/4/2003,Juventus,43,Midfielder,169,63,L
+ply517,Filip,Kostić,Serbia,11/1/1992,Juventus,17,Midfielder,184,82,L
+ply518,Manuel,Locatelli,Italy,1/8/1998,Juventus,5,Midfielder,186,75,R
+ply519,Weston,McKennie,USA,8/28/1998,Juventus,8,Midfielder,183,84,R
+ply520,Fabio,Miretti,Italy,8/3/2003,Juventus,20,Midfielder,179,65,R
+ply521,Leandro,Paredes,Argentina,6/29/1994,Juventus,32,Midfielder,180,75,R
+ply523,Adrien,Rabiot,France,4/3/1995,Juventus,25,Midfielder,191,80,L
+ply524,Marley,Aké,France,1/5/2001,Juventus,33,Forward,177,68,R
+ply525,Federico,Chiesa,Italy,10/25/1997,Juventus,7,Forward,175,70,R
+ply526,Cosimo Da,Graca,Italy,5/1/2002,Juventus,40,Forward,185,74,R
+ply527,Ángel Di,María,Argentina,2/14/1988,Juventus,22,Forward,180,75,L
+ply528,Kaio,Jorge,Brazil,1/24/2002,Juventus,21,Forward,182,71,R
+ply529,Moise,Kean,Italy,2/28/2000,Juventus,18,Forward,182,72,R
+ply530,Arkadiusz,Milik,Poland,2/28/1994,Juventus,14,Forward,186,78,L
+ply531,Matías,Soulé,Argentina,4/15/2003,Juventus,30,Forward,176,71,L
+ply532,Dušan,Vlahović,Serbia,1/28/2000,Juventus,9,Forward,190,75,L
+ply1655,Tobe,Leysen,Belgium,3/9/2002,KRC Genk,40,Goalkeeper,189,83,L
+ply1658,Maarten,Vandevoordt,Belgium,2/26/2002,KRC Genk,26,Goalkeeper,192,76,R
+ply1659,Gerardo,Arteaga,Mexico,9/7/1998,KRC Genk,5,Defender,174,65,L
+ply1661,Carlos,Cuesta,Colombia,3/9/1999,KRC Genk,46,Defender,182,80,R
+ply1663,Mark,McKenzie,USA,2/25/1999,KRC Genk,2,Defender,184,83,L
+ply1665,Daniel,Muñoz,Colombia,5/25/1996,KRC Genk,23,Defender,183,73,R
+ply1667,Ángelo,Preciado,Ecuador,2/18/1998,KRC Genk,77,Defender,173,73,R
+ply1672,Matías,Galarza,Argentina,3/4/2002,KRC Genk,25,Midfielder,180,71,R
+ply1673,Jay-Dee,Geusens,Belgium,3/5/2002,KRC Genk,15,Midfielder,185,72,R
+ply1674,Bryan,Heynen,Belgium,2/6/1997,KRC Genk,8,Midfielder,183,73,R
+ply1675,Patrik,Hrošovský,Slovakia,4/22/1992,KRC Genk,17,Midfielder,172,67,R
+ply1677,Luca,Oyen,Belgium,3/14/2003,KRC Genk,24,Midfielder,173,64,R
+ply1678,Mike,Trésor,Belgium,5/28/1999,KRC Genk,11,Midfielder,172,64,R
+ply1681,András,Németh,Hungary,11/9/2002,KRC Genk,35,Forward,187,78,R
+ply1682,Paul,Onuachu,Nigeria,5/28/1994,KRC Genk,18,Forward,201,93,R
+ply1683,Joseph,Paintsil,Ghana,2/1/1998,KRC Genk,28,Forward,168,66,R
+ply1684,Ally,Samatta,Tanzania,12/23/1992,KRC Genk,7,Forward,183,78,R
+ply1298,Marius,Adamonis,Lithuania,5/13/1997,Lazio Roma,31,Goalkeeper,191,80,R
+ply1301,Ivan,Provedel,Italy,3/17/1994,Lazio Roma,94,Goalkeeper,192,82,R
+ply1302,Enzo,Adeagbo,Switzerland,1/11/2002,Lazio Roma,83,Defender,191,78,R
+ply1303,Nicolò,Casale,Italy,2/14/1998,Lazio Roma,15,Defender,191,82,R
+ply1306,Elseid,Hysaj,Albania,2/2/1994,Lazio Roma,23,Defender,182,75,R
+ply1307,Dimitrije,Kamenović,Serbia,7/16/2000,Lazio Roma,16,Defender,188,83,L
+ply1308,Adam,Marušić,Montenegro,10/17/1992,Lazio Roma,77,Defender,185,76,R
+ply1310,Stefan,Radu,Romania,10/22/1986,Lazio Roma,26,Defender,183,79,L
+ply1311,Alessio,Romagnoli,Italy,1/12/1995,Lazio Roma,13,Defender,185,78,L
+ply1312,Toma,Bašić,Croatia,11/25/1996,Lazio Roma,88,Midfielder,190,80,L
+ply1313,Marco,Bertini,Italy,8/7/2002,Lazio Roma,50,Midfielder,185,68,R
+ply1314,Danilo,Cataldi,Italy,8/6/1994,Lazio Roma,32,Midfielder,180,75,R
+ply1315,Mohamed,Fares,Algeria,2/15/1996,Lazio Roma,93,Midfielder,183,75,L
+ply1316,Manuel,Lazzari,Italy,11/29/1993,Lazio Roma,29,Midfielder,174,67,R
+ply1317,Luis,Alberto,Spain,11/28/1992,Lazio Roma,10,Midfielder,183,74,R
+ply1318,Marcos,Antônio,Brazil,6/13/2000,Lazio Roma,6,Midfielder,166,63,R
+ply1319,Sergej,Milinković-Savić,Serbia,2/27/1995,Lazio Roma,21,Midfielder,191,82,R
+ply1320,Luka,Romero,Argentina,11/18/2004,Lazio Roma,18,Midfielder,165,64,L
+ply1321,Matías,Vecino,Uruguay,8/24/1991,Lazio Roma,5,Midfielder,187,81,R
+ply1322,Mattia,Zaccagni,Italy,6/16/1995,Lazio Roma,20,Midfielder,176,63,R
+ply1323,Matteo,Cancellieri,Italy,2/12/2002,Lazio Roma,11,Forward,180,78,L
+ply1324,Felipe,Anderson,Brazil,4/15/1993,Lazio Roma,7,Forward,175,70,R
+ply1325,Ciro,Immobile,Italy,2/20/1990,Lazio Roma,17,Forward,185,85,R
+ply2620,Dominik,Hładun,Poland,9/17/1995,Legia Warszawa,30,Goalkeeper,190,77,L
+ply2622,Wojciech,Muzyk,Poland,11/7/1998,Legia Warszawa,19,Goalkeeper,195,83,R
+ply2623,Kacper,Tobiasz,Poland,11/4/2002,Legia Warszawa,1,Goalkeeper,191,80,L
+ply2624,Artur,Jędrzejczyk,Poland,11/4/1987,Legia Warszawa,55,Defender,189,78,R
+ply2625,Mattias,Johansson,Sweden,2/16/1992,Legia Warszawa,6,Defender,174,64,R
+ply2626,Filip,Mladenović,Serbia,8/15/1991,Legia Warszawa,25,Defender,180,65,L
+ply2629,Lindsay,Rose,Mauritius,2/8/1992,Legia Warszawa,29,Defender,184,79,R
+ply2630,Yuri,Ribeiro,Portugal,1/24/1997,Legia Warszawa,5,Defender,175,72,L
+ply2631,Rafał,Augustyniak,Poland,10/14/1993,Legia Warszawa,8,Midfielder,185,79,R
+ply2632,Jurgen,Çelhaka,Albania,12/6/2000,Legia Warszawa,16,Midfielder,183,77,R
+ply2634,Bartosz,Kapustka,Poland,12/23/1996,Legia Warszawa,67,Midfielder,179,62,R
+ply2635,Jakub,Kisiel,Poland,2/5/2003,Legia Warszawa,63,Midfielder,184,74,R
+ply2636,Karol,Noiszewski,Poland,11/13/1999,Legia Warszawa,62,Midfielder,193,92,R
+ply2637,Bartosz,Slisz,Poland,3/29/1999,Legia Warszawa,99,Midfielder,179,70,R
+ply2638,Patryk,Sokołowski,Poland,9/25/1994,Legia Warszawa,18,Midfielder,182,73,R
+ply2639,Makana,Baku,Germany,4/8/1998,Legia Warszawa,28,Forward,177,72,R
+ply2642,Blaž,Kramer,Slovenia,6/1/1996,Legia Warszawa,9,Forward,191,87,R
+ply2649,Paweł,Wszołek,Poland,4/30/1992,Legia Warszawa,13,Forward,186,77,R
+ply2650,Daniel,Iversen,Denmark,7/19/1997,Leicester City,31,Goalkeeper,191,80,R
+ply2652,Danny,Ward,Wales,6/22/1993,Leicester City,1,Goalkeeper,191,88,R
+ply2653,Ryan,Bertrand,England,8/5/1989,Leicester City,5,Defender,179,85,L
+ply2655,Wout,Faes,Belgium,4/3/1998,Leicester City,3,Defender,187,84,R
+ply2656,James,Justin,England,2/23/1998,Leicester City,2,Defender,183,80,R
+ply2657,Çağlar,Söyüncü,Turkey,5/23/1996,Leicester City,4,Defender,187,82,R
+ply2658,Luke,Thomas,England,6/10/2001,Leicester City,33,Defender,181,68,L
+ply2660,Marc,Albrighton,England,11/18/1989,Leicester City,11,Midfielder,175,74,R
+ply2661,Daniel,Amartey,Ghana,12/21/1994,Leicester City,18,Midfielder,186,79,R
+ply2662,Harvey,Barnes,England,12/9/1997,Leicester City,7,Midfielder,182,66,R
+ply2663,Lewis,Brunt,England,11/6/2000,Leicester City,34,Midfielder,187,68,R
+ply2664,Kiernan,Dewsbury-Hall,England,9/6/1998,Leicester City,22,Midfielder,178,70,L
+ply2665,James,Maddison,England,11/23/1996,Leicester City,10,Midfielder,175,73,R
+ply2666,Nampalys,Mendy,Senegal,6/23/1992,Leicester City,24,Midfielder,167,73,R
+ply2667,Wilfred,Ndidi,Nigeria,12/16/1996,Leicester City,25,Midfielder,183,74,R
+ply2668,Dennis,Praet,Belgium,5/14/1994,Leicester City,26,Midfielder,181,78,R
+ply2669,Boubakary,Soumaré,France,2/27/1999,Leicester City,42,Midfielder,188,82,R
+ply2670,Ayoze,Pérez,Spain,7/29/1993,Leicester City,17,Forward,178,72,R
+ply2671,Kelechi,Iheanacho,Nigeria,10/3/1996,Leicester City,14,Forward,185,82,L
+ply2672,Jamie,Vardy,England,1/11/1987,Leicester City,9,Forward,179,76,R
+ply533,Lucas,Chevalier,France,11/6/2001,Lille OSC,30,Goalkeeper,192,78,R
+ply534,Adam,Jakubech,Slovakia,1/2/1997,Lille OSC,16,Goalkeeper,188,85,R
+ply535,Léo,Jardim,Brazil,3/20/1995,Lille OSC,1,Goalkeeper,188,82,R
+ply536,Alexsandro,Ribeiro,Brazil,8/9/1999,Lille OSC,4,Defender,192,90,R
+ply537,Bafodé,Diakité,France,1/6/2001,Lille OSC,18,Defender,185,82,R
+ply538,Gabriel,Gudmundsson,Sweden,4/29/1999,Lille OSC,5,Defender,181,74,L
+ply540,José,Fonte,Portugal,12/22/1983,Lille OSC,6,Defender,191,81,R
+ply541,Tiago,Djaló,Portugal,4/9/2000,Lille OSC,3,Defender,190,82,R
+ply543,Akim,Zedadka,France,5/30/1995,Lille OSC,13,Defender,173,70,R
+ply544,Benjamin,André,France,8/3/1990,Lille OSC,21,Midfielder,180,68,R
+ply545,André,Gomes,Portugal,7/30/1993,Lille OSC,28,Midfielder,188,84,R
+ply547,Rémy,Cabella,France,3/8/1990,Lille OSC,17,Midfielder,171,68,R
+ply548,Angel,Gomes,England,8/31/2000,Lille OSC,20,Midfielder,168,56,R
+ply549,Jonas,Martin,France,4/9/1990,Lille OSC,8,Midfielder,184,77,R
+ply550,Ugo,Raghouber,France,7/13/2003,Lille OSC,12,Midfielder,179,62,L
+ply551,Jonathan,Bamba,France,3/26/1996,Lille OSC,7,Forward,175,67,R
+ply552,Mohamed,Bayo,Guinea,6/4/1998,Lille OSC,27,Forward,188,76,R
+ply554,José,Bica,Portugal,6/16/2003,Lille OSC,39,Forward,176,66,R
+ply555,Isaac,Lihadji,France,4/10/2002,Lille OSC,19,Forward,177,70,L
+ply556,Adam,Ounas,Algeria,11/11/1996,Lille OSC,11,Forward,172,65,L
+ply557,Alan,Virginius,France,1/3/2003,Lille OSC,26,Forward,175,65,R
+ply558,Timothy,Weah,USA,2/22/2000,Lille OSC,22,Forward,183,66,R
+ply559,Edon,Zhegrova,Kosovo,3/31/1999,Lille OSC,23,Forward,181,72,L
+ply563,Caoimhin,Kelleher,Ireland,11/23/1998,Liverpool FC,62,Goalkeeper,188,74,R
+ply564,Trent,Alexander-Arnold,England,10/7/1998,Liverpool FC,66,Defender,180,69,R
+ply567,Joe,Gomez,England,5/23/1997,Liverpool FC,2,Defender,188,77,R
+ply568,Ibrahima,Konaté,France,5/25/1999,Liverpool FC,5,Defender,194,95,R
+ply569,Joel,Matip,Cameroon,8/8/1991,Liverpool FC,32,Defender,195,89,R
+ply570,Nathaniel,Phillips,England,3/21/1997,Liverpool FC,47,Defender,190,84,R
+ply571,Calvin,Ramsay,Scotland,7/31/2003,Liverpool FC,22,Defender,177,68,R
+ply572,Andrew,Robertson,Scotland,3/11/1994,Liverpool FC,26,Defender,178,64,L
+ply573,Kostas,Tsimikas,Greece,5/12/1996,Liverpool FC,21,Defender,179,70,L
+ply574,Virgil van,Dijk,Netherlands,7/8/1991,Liverpool FC,4,Defender,193,92,R
+ply576,Harvey,Elliott,England,4/4/2003,Liverpool FC,19,Midfielder,170,67,L
+ply578,Jordan,Henderson,England,6/17/1990,Liverpool FC,14,Midfielder,187,80,R
+ply579,Curtis,Jones,England,1/30/2001,Liverpool FC,17,Midfielder,185,75,R
+ply580,Naby,Keïta,Guinea,2/10/1995,Liverpool FC,8,Midfielder,172,64,R
+ply581,James,Milner,England,1/4/1986,Liverpool FC,7,Midfielder,175,70,R
+ply582,Alex,Oxlade-Chamberlain,England,8/15/1993,Liverpool FC,15,Midfielder,175,70,R
+ply585,Luis,Díaz,Colombia,1/13/1997,Liverpool FC,23,Forward,180,73,R
+ply586,Diogo,Jota,Portugal,12/4/1996,Liverpool FC,20,Forward,178,70,R
+ply587,Fabio,Carvalho,Portugal,8/30/2002,Liverpool FC,28,Forward,170,63,R
+ply588,Darwin,Núñez,Uruguay,6/24/1999,Liverpool FC,27,Forward,187,80,R
+ply589,Roberto,Firmino,Brazil,10/2/1991,Liverpool FC,9,Forward,181,76,R
+ply590,Mo,Salah,Egypt,6/15/1992,Liverpool FC,11,Forward,175,73,L
+ply1328,Daniil,Khudyakov,Russia,1/9/2004,Lokomotiv Moskva,53,Goalkeeper,194,85,R
+ply1329,Nikita,Matyunin,Russia,4/27/2004,Lokomotiv Moskva,54,Goalkeeper,194,83,R
+ply1330,Andrey,Savin,Russia,8/30/1999,Lokomotiv Moskva,60,Goalkeeper,194,89,R
+ply1331,Lucas,Fasson,Brazil,5/30/2001,Lokomotiv Moskva,3,Defender,190,79,L
+ply1332,Mikhail,Ivankov,Russia,6/17/2001,Lokomotiv Moskva,66,Defender,196,88,R
+ply1333,Tin,Jedvaj,Croatia,11/28/1995,Lokomotiv Moskva,16,Defender,185,81,R
+ply1334,Ivan,Kuzmichev,Russia,10/20/2000,Lokomotiv Moskva,20,Defender,196,86,R
+ply1335,Mark,Mampassi,Ukraine,3/12/2003,Lokomotiv Moskva,18,Defender,185,76,R
+ply1336,Mario,Mitaj,Albania,8/6/2003,Lokomotiv Moskva,12,Defender,185,71,L
+ply1338,Egor,Pogostnov,Russia,3/1/2004,Lokomotiv Moskva,59,Defender,196,86,R
+ply1339,Nayair,Tiknizyan,Russia,5/12/1999,Lokomotiv Moskva,71,Defender,180,75,L
+ply1340,Dmitri,Zhivoglyadov,Russia,5/29/1994,Lokomotiv Moskva,2,Defender,178,65,R
+ply1343,Artem,Karpukas,Russia,6/13/2002,Lokomotiv Moskva,93,Midfielder,184,75,R
+ply1344,Daniil,Kulikov,Russia,6/24/1998,Lokomotiv Moskva,69,Midfielder,178,66,R
+ply1345,Stanislav,Magkeev,Russia,3/27/1999,Lokomotiv Moskva,4,Midfielder,187,76,R
+ply1346,Konstantin,Maradishvili,Russia,2/7/2000,Lokomotiv Moskva,5,Midfielder,181,75,R
+ply1347,Anton,Miranchuk,Russia,10/17/1995,Lokomotiv Moskva,11,Midfielder,183,72,R
+ply1348,Daniil,Popov,Russia,2/27/2004,Lokomotiv Moskva,89,Midfielder,177,67,R
+ply1350,Rifat,Zhemaletdinov,Russia,9/20/1996,Lokomotiv Moskva,17,Midfielder,184,80,R
+ply1352,Ivan,Ignatyev,Russia,1/6/1999,Lokomotiv Moskva,9,Forward,180,72,R
+ply1353,Wilson,Isidor,France,8/27/2000,Lokomotiv Moskva,10,Forward,180,67,R
+ply1354,François,Kamano,Guinea,5/2/1996,Lokomotiv Moskva,25,Forward,182,77,R
+ply1355,Gyrano,Kerk,Netherlands,12/2/1995,Lokomotiv Moskva,7,Forward,175,68,R
+ply1357,Marko,Rakonjac,Montenegro,4/25/2000,Lokomotiv Moskva,77,Forward,192,78,R
+ply608,Johan,Dahlin,Sweden,9/8/1986,Malmö FF,27,Goalkeeper,192,94,R
+ply612,Felix,Beijmo,Sweden,1/31/1998,Malmö FF,14,Defender,186,82,R
+ply613,Matěj,Chaluš,Czech Republic,2/2/1998,Malmö FF,23,Defender,190,89,R
+ply614,Dennis,Hadžikadunić,Bosnia-Herzegovina,7/9/1998,Malmö FF,21,Defender,186,81,R
+ply615,Jonas,Knudsen,Denmark,9/16/1992,Malmö FF,3,Defender,187,72,L
+ply616,Niklas,Moisander,Finland,9/29/1985,Malmö FF,4,Defender,183,77,L
+ply617,Lasse,Nielsen,Denmark,1/8/1988,Malmö FF,24,Defender,185,82,R
+ply618,Martin,Olsson,Sweden,5/17/1988,Malmö FF,13,Defender,180,78,L
+ply620,Jo Inge,Berget,Norway,9/11/1990,Malmö FF,32,Midfielder,186,81,R
+ply621,Anders,Christiansen,Denmark,6/8/1990,Malmö FF,10,Midfielder,175,68,R
+ply625,Emmanuel,Lomotey,Ghana,12/19/1997,Malmö FF,40,Midfielder,190,79,R
+ply626,Sergio,Peña,Peru,9/28/1995,Malmö FF,8,Midfielder,178,70,R
+ply627,Erdal,Rakip,North Macedonia,2/13/1996,Malmö FF,7,Midfielder,178,71,R
+ply630,Mahamé,Siby,France,7/7/1996,Malmö FF,25,Midfielder,191,84,R
+ply631,Moustafa,Zeidan,Sweden,6/7/1998,Malmö FF,20,Midfielder,174,72,L
+ply633,Joseph,Ceesay,Sweden,6/3/1998,Malmö FF,15,Forward,178,69,R
+ply635,Isaac Kiese,Thelin,Sweden,6/24/1992,Malmö FF,9,Forward,189,83,R
+ply639,Scott,Carson,England,9/3/1985,Manchester City,33,Goalkeeper,188,86,R
+ply641,Stefan,Ortega,Germany,11/6/1992,Manchester City,18,Goalkeeper,185,88,R
+ply642,Manuel,Akanji,Switzerland,7/19/1995,Manchester City,25,Defender,187,91,R
+ply643,Nathan,Aké,Netherlands,2/18/1995,Manchester City,6,Defender,180,75,L
+ply644,João,Cancelo,Portugal,5/27/1994,Manchester City,7,Defender,182,74,R
+ply645,Aymeric,Laporte,Spain,5/27/1994,Manchester City,14,Defender,190,87,L
+ply647,Benjamin,Mendy,France,7/17/1994,Manchester City,22,Defender,185,85,L
+ply648,Rúben,Dias,Portugal,5/14/1997,Manchester City,3,Defender,187,82,R
+ply649,John,Stones,England,5/28/1994,Manchester City,5,Defender,188,70,R
+ply650,Kyle,Walker,England,5/28/1990,Manchester City,2,Defender,183,83,R
+ply651,Josh,Wilson-Esbrand,England,12/26/2002,Manchester City,97,Defender,176,63,L
+ply652,Bernardo,Silva,Portugal,8/10/1994,Manchester City,20,Midfielder,173,64,L
+ply653,Kevin De,Bruyne,Belgium,6/28/1991,Manchester City,17,Midfielder,181,70,R
+ply654,Phil,Foden,England,5/28/2000,Manchester City,47,Midfielder,171,70,L
+ply655,Jack,Grealish,England,9/10/1995,Manchester City,10,Midfielder,175,68,R
+ply656,İlkay,Gündoğan,Germany,10/24/1990,Manchester City,8,Midfielder,180,79,R
+ply657,Cole,Palmer,England,5/6/2002,Manchester City,80,Midfielder,189,72,L
+ply658,Kalvin,Phillips,England,12/2/1995,Manchester City,4,Midfielder,178,72,R
+ply660,Sergio,Gómez,Spain,9/4/2000,Manchester City,21,Midfielder,171,68,L
+ply661,Julián,Álvarez,Argentina,1/31/2000,Manchester City,19,Forward,170,71,R
+ply662,Erling,Haaland,Norway,7/21/2000,Manchester City,9,Forward,194,88,L
+ply664,Riyad,Mahrez,Algeria,2/21/1991,Manchester City,26,Forward,179,67,L
+ply672,De,Gea,Spain,11/7/1990,Manchester United,1,Goalkeeper,192,82,R
+ply673,Martin,Dúbravka,Slovakia,1/15/1989,Manchester United,31,Goalkeeper,191,83,R
+ply674,Tom,Heaton,England,4/15/1986,Manchester United,22,Goalkeeper,188,85,R
+ply675,Radek,Vítek,Czech Republic,10/24/2003,Manchester United,50,Goalkeeper,198,76,R
+ply676,Diogo,Dalot,Portugal,3/18/1999,Manchester United,20,Defender,184,77,R
+ply678,Phil,Jones,England,2/21/1992,Manchester United,4,Defender,185,71,R
+ply679,Victor,Lindelöf,Sweden,7/17/1994,Manchester United,2,Defender,187,82,R
+ply680,Harry,Maguire,England,3/5/1993,Manchester United,5,Defender,194,99,R
+ply681,Tyrell,Malacia,Netherlands,8/17/1999,Manchester United,12,Defender,175,67,L
+ply682,Lisandro,Martínez,Argentina,1/18/1998,Manchester United,6,Defender,175,77,L
+ply683,Teden,Mengi,England,4/30/2002,Manchester United,43,Defender,183,78,R
+ply684,Luke,Shaw,England,7/12/1995,Manchester United,23,Defender,178,75,L
+ply685,Axel,Tuanzebe,England,11/14/1997,Manchester United,38,Defender,186,81,R
+ply686,Raphaël,Varane,France,4/25/1993,Manchester United,19,Defender,191,81,R
+ply687,Aaron,Wan-Bissaka,England,11/26/1997,Manchester United,29,Defender,183,72,R
+ply688,Brandon,Williams,England,9/3/2000,Manchester United,33,Defender,172,63,R
+ply689,Bruno,Fernandes,Portugal,9/8/1994,Manchester United,8,Midfielder,179,69,R
+ply694,Scott,McTominay,Scotland,12/8/1996,Manchester United,39,Midfielder,193,88,R
+ply695,Facundo,Pellistri,Uruguay,12/20/2001,Manchester United,28,Midfielder,174,65,R
+ply696,Donny van de,Beek,Netherlands,4/18/1997,Manchester United,34,Midfielder,184,76,R
+ply697,Alejandro,Garnacho,Argentina,7/1/2004,Manchester United,49,Forward,180,80,R
+ply700,Anthony,Elanga,Sweden,4/27/2002,Manchester United,36,Forward,178,65,R
+ply702,Anthony,Martial,France,12/5/1995,Manchester United,9,Forward,181,76,R
+ply704,Marcus,Rashford,England,10/31/1997,Manchester United,10,Forward,185,70,R
+ply705,Jadon,Sancho,England,3/25/2000,Manchester United,25,Forward,180,76,R
+ply2337,Menno,Bergsen,Netherlands,8/26/1999,NK Maribor,81,Goalkeeper,186,76,R
+ply2338,Ažbe,Jug,Slovenia,3/3/1992,NK Maribor,1,Goalkeeper,192,96,R
+ply2341,Ignacio,Guerrico,Argentina,7/9/1998,NK Maribor,40,Defender,175,71,L
+ply2342,Sven,Karič,Slovenia,3/7/1998,NK Maribor,25,Defender,186,81,L
+ply2343,Vid,Koderman,Slovenia,4/18/2003,NK Maribor,42,Defender,177,71,L
+ply2344,Martin,Milec,Slovenia,9/20/1991,NK Maribor,22,Defender,174,70,R
+ply2345,Nemanja,Mitrovič,Slovenia,10/15/1992,NK Maribor,32,Defender,192,88,R
+ply2347,Gregor,Sikošek,Slovenia,2/13/1994,NK Maribor,12,Defender,176,74,R
+ply2348,Luka,Uskoković,Montenegro,4/10/1996,NK Maribor,23,Defender,193,87,R
+ply2349,Max,Watson,Sweden,2/3/1996,NK Maribor,20,Defender,186,82,R
+ply2350,Andraž,Žinič,Slovenia,2/12/1999,NK Maribor,29,Defender,179,76,R
+ply2352,Marko,Božič,Austria,5/14/1998,NK Maribor,8,Midfielder,182,78,R
+ply2355,Rok,Kronaveter,Slovenia,12/7/1986,NK Maribor,7,Midfielder,187,83,R
+ply2357,Aleks,Pihler,Slovenia,1/15/1994,NK Maribor,6,Midfielder,183,75,R
+ply2358,Jan,Repas,Slovenia,3/19/1997,NK Maribor,15,Midfielder,171,69,R
+ply2359,Danijel,Šturm,Slovenia,1/4/1999,NK Maribor,11,Midfielder,182,75,R
+ply2360,Marko,Tolić,Croatia,7/5/1996,NK Maribor,44,Midfielder,189,77,R
+ply2361,Vladan,Vidaković,Serbia,3/14/1999,NK Maribor,14,Midfielder,193,80,R
+ply2362,Roko,Baturina,Croatia,6/20/2000,NK Maribor,18,Forward,187,82,L
+ply2363,Ivan,Brnić,Croatia,8/23/2001,NK Maribor,17,Forward,175,68,R
+ply2364,Marin,Laušić,Croatia,6/26/2001,NK Maribor,30,Forward,187,75,R
+ply2366,Rok,Sirk,Slovenia,9/10/1993,NK Maribor,13,Forward,183,77,R
+ply2368,Žan,Vipotnik,Slovenia,3/18/2002,NK Maribor,77,Forward,185,81,R
+ply1359,Ögmundur,Kristinsson,Iceland,6/19/1989,Olympiakos Piraeus,31,Goalkeeper,193,89,R
+ply1363,Tomáš,Vaclík,Czech Republic,3/29/1989,Olympiakos Piraeus,1,Goalkeeper,189,85,R
+ply1364,Athanasios,Androutsos,Greece,5/6/1997,Olympiakos Piraeus,14,Defender,182,65,R
+ply1365,Ousseynou,Ba,Senegal,11/11/1995,Olympiakos Piraeus,24,Defender,192,84,R
+ply1366,Pape,Cissé,Senegal,9/14/1995,Olympiakos Piraeus,66,Defender,197,83,R
+ply1368,Leonardo,Koutris,Greece,7/23/1995,Olympiakos Piraeus,23,Defender,170,71,L
+ply1369,Kenny,Lala,France,10/3/1991,Olympiakos Piraeus,27,Defender,178,78,R
+ply1374,Sokratis,Papastathopoulos,Greece,6/9/1988,Olympiakos Piraeus,15,Defender,186,85,R
+ply1376,Oleg,Reabciuk,Moldova,1/16/1998,Olympiakos Piraeus,45,Defender,180,72,L
+ply1377,Panagiotis,Retsos,Greece,8/9/1998,Olympiakos Piraeus,4,Defender,186,75,R
+ply1378,Šime,Vrsaljko,Croatia,1/10/1992,Olympiakos Piraeus,2,Defender,181,76,R
+ply1379,Andreas,Bouchalakis,Greece,4/5/1993,Olympiakos Piraeus,5,Midfielder,186,83,L
+ply1380,Aguibou,Camara,Guinea,5/20/2001,Olympiakos Piraeus,22,Midfielder,167,60,L
+ply1385,Yann,M'Vila,France,6/29/1990,Olympiakos Piraeus,6,Midfielder,182,80,R
+ply1386,Pierre,Malong,Cameroon,7/26/1995,Olympiakos Piraeus,8,Midfielder,180,79,R
+ply1388,Pep,Biel,Spain,9/5/1996,Olympiakos Piraeus,21,Midfielder,167,64,L
+ply1389,Garry,Rodrigues,Cape Verde,11/27/1990,Olympiakos Piraeus,77,Midfielder,173,70,R
+ply1390,James,Rodríguez,Colombia,7/12/1991,Olympiakos Piraeus,10,Midfielder,181,78,L
+ply1391,Diadié,Samassékou,Mali,1/11/1996,Olympiakos Piraeus,38,Midfielder,175,70,R
+ply1392,Mathieu,Valbuena,France,9/28/1984,Olympiakos Piraeus,28,Midfielder,167,58,R
+ply1393,Cédric,Bakambu,Congo DR,4/11/1991,Olympiakos Piraeus,94,Forward,182,73,R
+ply1394,Josh,Bowler,England,3/5/1999,Olympiakos Piraeus,20,Forward,181,73,L
+ply1395,Konrad de la,Fuente,USA,7/16/2001,Olympiakos Piraeus,30,Forward,176,73,R
+ply1397,Youssef,El-Arabi,Morocco,2/3/1987,Olympiakos Piraeus,11,Forward,183,84,R
+ply1399,Aboubakar,Kamara,Mauritania,3/7/1995,Olympiakos Piraeus,47,Forward,177,75,R
+ply1400,Georgios,Masouras,Greece,1/1/1994,Olympiakos Piraeus,19,Forward,184,75,R
+ply1686,Anthony,Lopes,Portugal,10/1/1990,Olympique Lyon,1,Goalkeeper,184,81,L
+ply1687,Kayne,Bonnevie,France,7/22/2001,Olympique Lyon,40,Goalkeeper,191,76,L
+ply1688,Julian,Pollersbeck,Germany,8/16/1994,Olympique Lyon,30,Goalkeeper,195,87,R
+ply1689,Rémy,Riou,France,8/6/1987,Olympique Lyon,35,Goalkeeper,191,81,R
+ply1690,Damien Da,Silva,France,5/17/1988,Olympique Lyon,21,Defender,184,82,R
+ply1691,Sinaly,Diomandé,Ivory Coast,4/9/2001,Olympique Lyon,2,Defender,184,74,R
+ply1692,Malo,Gusto,France,5/19/2003,Olympique Lyon,27,Defender,179,76,R
+ply1696,Castello,Lukeba,France,12/17/2002,Olympique Lyon,4,Defender,184,73,L
+ply1697,Houssem,Aouar,France,6/30/1998,Olympique Lyon,8,Midfielder,175,70,R
+ply1698,Maxence,Caqueret,France,2/15/2000,Olympique Lyon,25,Midfielder,174,63,R
+ply1700,Mohamed El,Arouch,France,4/6/2004,Olympique Lyon,32,Midfielder,166,56,R
+ply1701,Romain,Faivre,France,7/14/1998,Olympique Lyon,15,Midfielder,180,75,L
+ply1702,Johann,Lepenant,France,10/22/2002,Olympique Lyon,24,Midfielder,176,65,R
+ply1703,Jeff,Reine-Adélaïde,France,1/17/1998,Olympique Lyon,22,Midfielder,188,75,R
+ply1704,Thiago,Mendes,Brazil,3/15/1992,Olympique Lyon,23,Midfielder,177,72,R
+ply1705,Bradley,Barcola,France,9/2/2002,Olympique Lyon,26,Forward,182,66,R
+ply1707,Moussa,Dembélé,France,7/12/1996,Olympique Lyon,9,Forward,183,74,R
+ply1708,Alexandre,Lacazette,France,5/28/1991,Olympique Lyon,91,Forward,176,73,R
+ply1710,Karl Toko,Ekambi,Cameroon,9/14/1992,Olympique Lyon,7,Forward,185,78,R
+ply1403,Simon,Ngapandouetnbu,Cameroon,4/12/2003,Olympique Marseille,1,Goalkeeper,180,76,R
+ply1404,Pau,López,Spain,12/13/1994,Olympique Marseille,16,Goalkeeper,189,77,L
+ply1405,Rubén,Blanco,Spain,7/25/1995,Olympique Marseille,36,Goalkeeper,189,80,R
+ply1406,Eric,Bailly,Ivory Coast,4/12/1994,Olympique Marseille,3,Defender,187,77,R
+ply1407,Leonardo,Balerdi,Argentina,1/26/1999,Olympique Marseille,5,Defender,188,72,R
+ply1408,Samuel,Gigot,France,10/12/1993,Olympique Marseille,4,Defender,187,83,R
+ply1409,Issa,Kabore,Burkina Faso,5/12/2001,Olympique Marseille,29,Defender,180,70,R
+ply1410,Aaron,Kamardin,France,4/8/2002,Olympique Marseille,37,Defender,183,77,R
+ply1411,Sead,Kolašinac,Bosnia-Herzegovina,6/20/1993,Olympique Marseille,23,Defender,183,85,L
+ply1412,Nuno,Tavares,Portugal,1/26/2000,Olympique Marseille,30,Defender,184,76,L
+ply1414,Souleymane Isaak,Touré,France,3/28/2003,Olympique Marseille,18,Defender,190,75,L
+ply1415,Ugo,Bertelli,France,7/15/2003,Olympique Marseille,31,Midfielder,168,54,R
+ply1416,Jonathan,Clauss,France,9/25/1992,Olympique Marseille,7,Midfielder,185,67,R
+ply1418,Mattéo,Guendouzi,France,4/14/1999,Olympique Marseille,6,Midfielder,185,68,R
+ply1419,Pape,Gueye,Senegal,1/24/1999,Olympique Marseille,22,Midfielder,189,70,L
+ply1420,Amine,Harit,Morocco,6/18/1997,Olympique Marseille,77,Midfielder,180,67,R
+ply1421,Bilal,Nadir,France,11/28/2003,Olympique Marseille,39,Midfielder,179,62,L
+ply1422,Dimitri,Payet,France,3/29/1987,Olympique Marseille,10,Midfielder,175,77,R
+ply1423,Valentin,Rongier,France,12/7/1994,Olympique Marseille,21,Midfielder,172,70,R
+ply1424,Paolo,Sciortino,France,11/5/2003,Olympique Marseille,34,Midfielder,177,70,R
+ply1425,Cheick,Souaré,France,9/3/2002,Olympique Marseille,41,Midfielder,170,61,L
+ply1426,Jordan,Veretout,France,3/1/1993,Olympique Marseille,27,Midfielder,177,75,R
+ply1427,Salim Ben,Seghir,France,2/24/2003,Olympique Marseille,32,Forward,174,57,R
+ply1428,Bamba,Dieng,Senegal,3/23/2000,Olympique Marseille,12,Forward,178,72,R
+ply1430,Luis,Suárez,Colombia,12/2/1997,Olympique Marseille,11,Forward,185,79,R
+ply1431,Cengiz,Ünder,Turkey,7/14/1997,Olympique Marseille,17,Forward,173,66,L
+ply718,Gianluigi,Donnarumma,Italy,2/25/1999,Paris Saint-Germain,99,Goalkeeper,196,90,R
+ply719,Alexandre,Letellier,France,12/11/1990,Paris Saint-Germain,90,Goalkeeper,193,93,R
+ply720,Keylor,Navas,Costa Rica,12/15/1986,Paris Saint-Germain,1,Goalkeeper,185,80,R
+ply721,Sergio,Rico,Spain,9/1/1993,Paris Saint-Germain,16,Goalkeeper,195,90,R
+ply722,El Chadaïlle,Bitshiabu,France,5/16/2005,Paris Saint-Germain,31,Defender,196,95,L
+ply723,Achraf,Hakimi,Morocco,11/4/1998,Paris Saint-Germain,2,Defender,181,73,R
+ply724,Juan,Bernat,Spain,3/1/1993,Paris Saint-Germain,14,Defender,170,67,L
+ply725,Presnel,Kimpembe,France,8/13/1995,Paris Saint-Germain,3,Defender,189,80,L
+ply727,Nordi,Mukiele,France,11/1/1997,Paris Saint-Germain,26,Defender,187,84,R
+ply728,Nuno,Mendes,Portugal,6/19/2002,Paris Saint-Germain,25,Defender,184,72,L
+ply729,Sergio,Ramos,Spain,3/30/1986,Paris Saint-Germain,4,Defender,184,82,R
+ply730,Carlos,Soler,Spain,1/2/1997,Paris Saint-Germain,28,Midfielder,180,76,R
+ply732,Fabián,Ruiz,Spain,4/3/1996,Paris Saint-Germain,8,Midfielder,189,70,L
+ply733,Pablo,Sarabia,Spain,5/11/1992,Paris Saint-Germain,19,Midfielder,174,70,L
+ply734,Renato,Sanches,Portugal,8/18/1997,Paris Saint-Germain,18,Midfielder,176,70,R
+ply735,Marco,Verratti,Italy,11/5/1992,Paris Saint-Germain,6,Midfielder,165,60,R
+ply738,Hugo,Ekitike,France,6/20/2002,Paris Saint-Germain,44,Forward,189,75,R
+ply739,Kylian,Mbappé,France,12/20/1998,Paris Saint-Germain,7,Forward,178,73,R
+ply740,Lionel,Messi,Argentina,6/24/1987,Paris Saint-Germain,30,Forward,170,72,L
+ply2677,Sergio,Padt,Netherlands,6/6/1990,PFC Ludogorets Razgrad,1,Goalkeeper,197,82,R
+ply2678,Simon,Sluga,Croatia,3/17/1993,PFC Ludogorets Razgrad,12,Goalkeeper,191,81,R
+ply2682,Žan,Karničnik,Slovenia,9/18/1994,PFC Ludogorets Razgrad,21,Defender,184,69,R
+ply2684,Igor,Plastun,Ukraine,8/20/1990,PFC Ludogorets Razgrad,32,Defender,193,80,R
+ply2687,Olivier,Verdon,Benin,10/5/1995,PFC Ludogorets Razgrad,24,Defender,190,85,R
+ply2690,Claude,Gonçalves,Portugal,4/9/1994,PFC Ludogorets Razgrad,8,Midfielder,174,69,R
+ply2694,Pedro,Naressi,Brazil,1/10/1998,PFC Ludogorets Razgrad,30,Midfielder,178,78,R
+ply2695,Jakub,Piotrowski,Poland,10/4/1997,PFC Ludogorets Razgrad,6,Midfielder,188,81,R
+ply2699,Kiril,Despodov,Bulgaria,11/11/1996,PFC Ludogorets Razgrad,11,Forward,179,74,R
+ply2704,Bernard,Tekpetey,Ghana,9/3/1997,PFC Ludogorets Razgrad,37,Forward,172,69,R
+ply2706,Matías,Tissera,Argentina,9/6/1996,PFC Ludogorets Razgrad,10,Forward,180,72,R
+ply2101,Walter,Benítez,Argentina,1/19/1993,PSV Eindhoven,1,Goalkeeper,191,91,R
+ply2102,Joël,Drommel,Netherlands,11/16/1996,PSV Eindhoven,16,Goalkeeper,192,89,R
+ply2104,Boy,Waterman,Netherlands,1/24/1984,PSV Eindhoven,24,Goalkeeper,188,83,R
+ply2105,Olivier,Boscagli,France,11/18/1997,PSV Eindhoven,18,Defender,181,68,L
+ply2106,Jarrad,Branthwaite,England,6/27/2002,PSV Eindhoven,22,Defender,195,85,L
+ply2107,Ki-Jana,Hoever,Netherlands,1/18/2002,PSV Eindhoven,2,Defender,183,72,R
+ply2108,Mauro,Júnior,Brazil,5/6/1999,PSV Eindhoven,17,Defender,171,62,L
+ply2109,Philipp,Max,Germany,9/30/1993,PSV Eindhoven,31,Defender,177,75,L
+ply2110,Phillipp,Mwene,Austria,1/29/1994,PSV Eindhoven,29,Defender,170,68,R
+ply2111,Armando,Obispo,Netherlands,3/5/1999,PSV Eindhoven,4,Defender,185,72,L
+ply2113,Jordan,Teze,Netherlands,9/30/1999,PSV Eindhoven,3,Defender,183,68,R
+ply2114,Erick,Gutiérrez,Mexico,6/15/1995,PSV Eindhoven,15,Midfielder,177,69,L
+ply2115,Richie,Ledezma,USA,9/6/2000,PSV Eindhoven,37,Midfielder,168,64,R
+ply2116,Ibrahim,Sangaré,Ivory Coast,12/2/1997,PSV Eindhoven,6,Midfielder,191,77,R
+ply2117,Xavi,Simons,Netherlands,4/21/2003,PSV Eindhoven,7,Midfielder,168,58,R
+ply2118,Guus,Til,Netherlands,12/22/1997,PSV Eindhoven,20,Midfielder,186,79,R
+ply2119,Marco van,Ginkel,Netherlands,12/1/1992,PSV Eindhoven,8,Midfielder,186,82,R
+ply2120,Joey,Veerman,Netherlands,11/19/1998,PSV Eindhoven,23,Midfielder,185,81,R
+ply2122,Anwar El,Ghazi,Netherlands,5/3/1995,PSV Eindhoven,21,Forward,189,87,R
+ply2123,Cody,Gakpo,Netherlands,5/7/1999,PSV Eindhoven,11,Forward,187,76,R
+ply2125,Noni,Madueke,England,3/10/2002,PSV Eindhoven,10,Forward,182,65,L
+ply2370,Luka,Gugeshashvili,Georgia,4/29/1999,Qarabağ FK,23,Goalkeeper,196,85,L
+ply2371,Şahrudin,Mahammadaliyev,Azerbaijan,6/12/1994,Qarabağ FK,1,Goalkeeper,188,82,R
+ply2376,Rahil,Mammadov,Azerbaijan,11/24/1995,Qarabağ FK,4,Defender,191,75,R
+ply2378,Maksim,Medvedev,Azerbaijan,9/29/1989,Qarabağ FK,5,Defender,175,71,R
+ply2380,Marko,Vešović,Montenegro,8/28/1991,Qarabağ FK,29,Defender,180,75,R
+ply2386,Júlio,Romão,Brazil,3/29/1998,Qarabağ FK,6,Midfielder,193,81,R
+ply2388,Leandro,Andrade,Portugal,9/24/1999,Qarabağ FK,15,Midfielder,177,75,R
+ply2389,Filip,Ozobić,Azerbaijan,4/8/1991,Qarabağ FK,19,Midfielder,178,70,R
+ply2392,Marko,Janković,Montenegro,7/9/1995,Qarabağ FK,8,Forward,172,67,L
+ply2393,Owusu,Kwabena,Ghana,6/18/1997,Qarabağ FK,11,Forward,182,73,R
+ply2395,Ramil,Sheydaev,Azerbaijan,3/15/1996,Qarabağ FK,77,Forward,187,77,R
+ply2396,Abdellah,Zoubir,France,12/5/1991,Qarabağ FK,10,Forward,180,75,R
+ply743,Janis,Blaswich,Germany,5/2/1991,RB Leipzig,21,Goalkeeper,193,88,R
+ply744,Péter,Gulácsi,Hungary,5/6/1990,RB Leipzig,1,Goalkeeper,191,86,R
+ply748,Abdou,Diallo,Senegal,5/4/1996,RB Leipzig,37,Defender,186,79,L
+ply749,Joško,Gvardiol,Croatia,1/23/2002,RB Leipzig,32,Defender,185,82,L
+ply750,Marcel,Halstenberg,Germany,9/27/1991,RB Leipzig,23,Defender,188,87,L
+ply751,Benjamin,Henrichs,Germany,2/23/1997,RB Leipzig,39,Defender,183,79,R
+ply752,Lukas,Klostermann,Germany,6/3/1996,RB Leipzig,16,Defender,187,88,R
+ply753,Willi,Orban,Hungary,11/3/1992,RB Leipzig,4,Defender,186,87,R
+ply754,David,Raum,Germany,4/22/1998,RB Leipzig,22,Defender,180,75,L
+ply755,Mohamed,Simakan,France,5/3/2000,RB Leipzig,2,Defender,187,82,R
+ply756,Dani,Olmo,Spain,5/7/1998,RB Leipzig,7,Midfielder,179,72,R
+ply757,Emil,Forsberg,Sweden,10/23/1991,RB Leipzig,10,Midfielder,177,76,R
+ply758,Amadou,Haïdara,Mali,1/31/1998,RB Leipzig,8,Midfielder,175,72,R
+ply759,Kevin,Kampl,Slovenia,10/9/1990,RB Leipzig,44,Midfielder,178,66,R
+ply760,Konrad,Laimer,Austria,5/27/1997,RB Leipzig,27,Midfielder,180,72,R
+ply761,Xaver,Schlager,Austria,9/28/1997,RB Leipzig,24,Midfielder,174,76,L
+ply762,Dominik,Szoboszlai,Hungary,10/25/2000,RB Leipzig,17,Midfielder,186,74,R
+ply763,André,Silva,Portugal,11/6/1995,RB Leipzig,19,Forward,185,84,R
+ply764,Hugo,Novoa,Spain,1/24/2003,RB Leipzig,38,Forward,182,70,R
+ply765,Christopher,Nkunku,France,11/14/1997,RB Leipzig,18,Forward,175,73,R
+ply766,Yussuf,Poulsen,Denmark,6/15/1994,RB Leipzig,9,Forward,192,84,R
+ply767,Timo,Werner,Germany,3/6/1996,RB Leipzig,11,Forward,181,75,R
+ply776,Philipp,Köhn,Switzerland,4/2/1998,RB Salzburg,18,Goalkeeper,191,75,R
+ply779,Alexander,Walke,Germany,6/6/1983,RB Salzburg,33,Goalkeeper,189,88,R
+ply782,Amar,Dedić,Bosnia-Herzegovina,8/18/2002,RB Salzburg,70,Defender,180,70,R
+ply784,Strahinja,Pavlović,Serbia,5/24/2001,RB Salzburg,31,Defender,194,84,L
+ply785,Kamil,Piątkowski,Poland,6/21/2000,RB Salzburg,4,Defender,191,83,R
+ply786,Oumar,Solet,France,2/7/2000,RB Salzburg,22,Defender,192,81,R
+ply787,Andreas,Ulmer,Austria,10/30/1985,RB Salzburg,17,Defender,175,73,L
+ply788,Ignace Van Der,Brempt,Belgium,4/1/2002,RB Salzburg,2,Defender,187,71,R
+ply789,Max,Wöber,Austria,2/4/1998,RB Salzburg,39,Defender,188,76,L
+ply790,Antoine,Bernède,France,5/26/1999,RB Salzburg,10,Midfielder,177,74,L
+ply791,Nicolás,Capaldo,Argentina,9/14/1998,RB Salzburg,7,Midfielder,177,73,R
+ply794,Youba,Diarra,Mali,3/24/1998,RB Salzburg,24,Midfielder,178,79,R
+ply795,Lucas,Gourna-Douath,France,8/5/2003,RB Salzburg,27,Midfielder,185,78,R
+ply797,Maurits,Kjærgaard,Denmark,6/26/2003,RB Salzburg,14,Midfielder,186,70,R
+ply799,Nicolas,Seiwald,Austria,5/4/2001,RB Salzburg,13,Midfielder,179,70,R
+ply800,Luka,Sučić,Croatia,9/8/2002,RB Salzburg,21,Midfielder,185,71,L
+ply801,Samson,Tijani,Nigeria,5/17/2002,RB Salzburg,44,Midfielder,170,63,R
+ply802,Chikwubuike,Adamu,Austria,6/6/2001,RB Salzburg,9,Forward,182,79,R
+ply804,Sékou,Koïta,Mali,11/28/1999,RB Salzburg,20,Forward,173,66,L
+ply806,Noah,Okafor,Switzerland,5/24/2000,RB Salzburg,77,Forward,185,85,R
+ply807,Benjamin,Šeško,Slovenia,5/31/2003,RB Salzburg,30,Forward,193,77,R
+ply811,Thibaut,Courtois,Belgium,5/11/1992,Real Madrid,1,Goalkeeper,200,96,L
+ply813,Lucas,Cañizares,Spain,5/10/2002,Real Madrid,30,Goalkeeper,187,81,R
+ply814,Luis,López,Spain,5/8/2001,Real Madrid,26,Goalkeeper,193,84,L
+ply815,Andriy,Lunin,Ukraine,2/11/1999,Real Madrid,13,Goalkeeper,191,84,R
+ply816,David,Alaba,Austria,6/24/1992,Real Madrid,4,Defender,180,78,L
+ply817,Álvaro,Odriozola,Spain,12/14/1995,Real Madrid,16,Defender,176,66,R
+ply818,Dani,Carvajal,Spain,1/11/1992,Real Madrid,2,Defender,173,74,R
+ply819,Eder,Militão,Brazil,1/18/1998,Real Madrid,3,Defender,186,78,R
+ply820,Jesús,Vallejo,Spain,1/5/1997,Real Madrid,5,Defender,184,79,R
+ply821,Ferland,Mendy,France,6/8/1995,Real Madrid,23,Defender,180,73,L
+ply824,Antonio,Rüdiger,Germany,3/3/1993,Real Madrid,22,Defender,190,85,R
+ply825,Eduardo,Camavinga,France,11/10/2002,Real Madrid,12,Midfielder,182,68,L
+ply826,Dani,Ceballos,Spain,8/7/1996,Real Madrid,19,Midfielder,179,71,R
+ply827,Toni,Kroos,Germany,1/4/1990,Real Madrid,8,Midfielder,183,76,R
+ply829,Aurélien,Tchouaméni,France,1/27/2000,Real Madrid,18,Midfielder,188,81,R
+ply830,Federico,Valverde,Uruguay,7/22/1998,Real Madrid,15,Midfielder,182,78,R
+ply831,Karim,Benzema,France,12/19/1987,Real Madrid,9,Forward,185,81,R
+ply832,Eden,Hazard,Belgium,1/7/1991,Real Madrid,7,Forward,175,74,R
+ply833,Lucas,Vázquez,Spain,7/1/1991,Real Madrid,17,Forward,173,71,R
+ply834,Marco,Asensio,Spain,1/21/1996,Real Madrid,11,Forward,182,76,L
+ply837,Vinícius,Júnior,Brazil,7/12/2000,Real Madrid,20,Forward,176,73,R
+ply2397,Colin,Coosemans,Belgium,8/3/1992,RSC Anderlecht,26,Goalkeeper,186,84,R
+ply2398,Hendrik Van,Crombrugge,Belgium,4/30/1993,RSC Anderlecht,30,Goalkeeper,188,86,L
+ply2400,Bart,Verbruggen,Netherlands,8/18/2002,RSC Anderlecht,16,Goalkeeper,193,75,R
+ply2402,Hannes,Delcroix,Belgium,2/28/1999,RSC Anderlecht,3,Defender,185,78,L
+ply2403,Wesley,Hoedt,Netherlands,3/6/1994,RSC Anderlecht,4,Defender,188,77,L
+ply2404,Lucas,Lissens,Belgium,7/25/2001,RSC Anderlecht,47,Defender,184,74,R
+ply2405,Michael,Murillo,Panama,2/11/1996,RSC Anderlecht,62,Defender,183,75,R
+ply2407,Killian,Sardella,Belgium,5/2/2002,RSC Anderlecht,54,Defender,177,64,R
+ply2409,Anouar Ait El,Hadj,Belgium,4/20/2002,RSC Anderlecht,46,Midfielder,168,70,R
+ply2410,Kristian,Arnstad,Norway,9/7/2003,RSC Anderlecht,61,Midfielder,168,60,R
+ply2411,Majeed,Ashimeru,Ghana,10/10/1997,RSC Anderlecht,18,Midfielder,182,72,R
+ply2412,Amadou,Diawara,Guinea,7/17/1997,RSC Anderlecht,21,Midfielder,182,76,R
+ply2413,Marco,Kana,Belgium,8/8/2002,RSC Anderlecht,55,Midfielder,182,62,R
+ply2414,Théo,Leoni,Belgium,4/21/2000,RSC Anderlecht,71,Midfielder,180,70,L
+ply2416,Lior,Refaelov,Israel,4/26/1986,RSC Anderlecht,11,Midfielder,175,70,R
+ply2418,Mario,Stroeykens,Belgium,9/29/2004,RSC Anderlecht,29,Midfielder,183,77,R
+ply2419,Adrien,Trebel,France,3/3/1991,RSC Anderlecht,25,Midfielder,174,70,L
+ply2420,Yari,Verschaeren,Belgium,7/12/2001,RSC Anderlecht,10,Midfielder,172,69,R
+ply2421,Francis,Amuzu,Belgium,8/23/1999,RSC Anderlecht,7,Forward,170,65,R
+ply2424,Sebastiano,Esposito,Italy,7/2/2002,RSC Anderlecht,70,Forward,187,79,R
+ply2425,Fábio,Silva,Portugal,7/19/2002,RSC Anderlecht,99,Forward,185,75,R
+ply2426,Benito,Raman,Belgium,11/7/1994,RSC Anderlecht,9,Forward,172,67,R
+ply842,Marko,Dmitrović,Serbia,1/24/1992,Sevilla FC,1,Goalkeeper,189,94,L
+ply843,Marcos,Acuña,Argentina,10/28/1991,Sevilla FC,19,Defender,172,69,L
+ply844,Alex,Telles,Brazil,12/15/1992,Sevilla FC,3,Defender,181,71,L
+ply845,Jesús,Navas,Spain,11/21/1985,Sevilla FC,16,Defender,172,60,R
+ply846,José,Ángel,Spain,1/29/2002,Sevilla FC,30,Defender,184,80,R
+ply849,Gonzalo,Montiel,Argentina,1/1/1997,Sevilla FC,2,Defender,176,70,R
+ply850,Tanguy,Nianzou,France,6/7/2002,Sevilla FC,14,Defender,191,85,R
+ply851,Pablo,Pérez,Spain,8/18/2001,Sevilla FC,26,Defender,174,70,L
+ply852,Karim,Rekik,Netherlands,12/2/1994,Sevilla FC,4,Defender,186,84,L
+ply853,Thomas,Delaney,Denmark,9/3/1991,Sevilla FC,18,Midfielder,182,79,L
+ply855,Papu,Gómez,Argentina,2/15/1988,Sevilla FC,24,Midfielder,167,68,R
+ply856,Nemanja,Gudelj,Serbia,11/16/1991,Sevilla FC,6,Midfielder,187,81,R
+ply858,Adnan,Januzaj,Belgium,2/5/1995,Sevilla FC,11,Midfielder,186,75,L
+ply859,Joan,Jordán,Spain,7/6/1994,Sevilla FC,8,Midfielder,183,74,R
+ply860,Nacho,Quintana,Spain,2/23/2001,Sevilla FC,43,Midfielder,178,75,R
+ply861,Óliver,Torres,Spain,11/10/1994,Sevilla FC,21,Midfielder,175,68,R
+ply863,Ivan,Rakitić,Croatia,3/10/1988,Sevilla FC,10,Midfielder,184,78,R
+ply865,Kasper,Dolberg,Denmark,10/6/1997,Sevilla FC,5,Forward,187,83,R
+ply866,Youssef,En-Nesyri,Morocco,6/1/1997,Sevilla FC,15,Forward,188,73,L
+ply867,Érik,Lamela,Argentina,3/4/1992,Sevilla FC,17,Forward,181,80,L
+ply868,Rafa,Mir,Spain,6/18/1997,Sevilla FC,12,Forward,191,75,R
+ply872,Andriy,Pyatov,Ukraine,6/28/1984,Shakhtar Donetsk,30,Goalkeeper,190,90,R
+ply873,Oleksiy,Shevchenko,Ukraine,2/24/1992,Shakhtar Donetsk,1,Goalkeeper,188,81,R
+ply874,Anatoliy,Trubin,Ukraine,8/1/2001,Shakhtar Donetsk,81,Goalkeeper,199,86,R
+ply875,Valeriy,Bondar,Ukraine,2/27/1999,Shakhtar Donetsk,5,Defender,172,73,R
+ply877,Yukhym,Konoplya,Ukraine,8/26/1999,Shakhtar Donetsk,26,Defender,180,74,R
+ply878,Viktor,Kornienko,Ukraine,2/14/1999,Shakhtar Donetsk,99,Defender,175,70,L
+ply880,Sergiy,Kryvtsov,Ukraine,3/15/1991,Shakhtar Donetsk,4,Defender,186,83,R
+ply881,Lucas,Taylor,Brazil,4/10/1995,Shakhtar Donetsk,23,Defender,177,70,R
+ply882,Mykola,Matvienko,Ukraine,5/2/1996,Shakhtar Donetsk,22,Defender,182,74,L
+ply883,Bogdan,Mykhaylychenko,Ukraine,3/21/1997,Shakhtar Donetsk,15,Defender,179,73,L
+ply884,Artem,Bondarenko,Ukraine,8/21/2000,Shakhtar Donetsk,21,Midfielder,182,73,L
+ply885,Neven,Đurasek,Croatia,8/15/1998,Shakhtar Donetsk,17,Midfielder,180,74,R
+ply886,Dmytro,Kryskiv,Ukraine,10/6/2000,Shakhtar Donetsk,16,Midfielder,180,67,R
+ply887,Mykhaylo,Mudryk,Ukraine,1/5/2001,Shakhtar Donetsk,10,Midfielder,175,61,R
+ply888,Yegor,Nazaryna,Ukraine,7/10/1997,Shakhtar Donetsk,29,Midfielder,183,69,R
+ply890,Ivan,Petryak,Ukraine,3/13/1994,Shakhtar Donetsk,34,Midfielder,171,63,R
+ply891,Taras,Stepanenko,Ukraine,8/8/1989,Shakhtar Donetsk,6,Midfielder,181,76,L
+ply893,Dmytro,Topalov,Ukraine,3/12/1998,Shakhtar Donetsk,20,Midfielder,176,70,L
+ply894,Andriy,Totovytskyy,Ukraine,1/20/1993,Shakhtar Donetsk,7,Midfielder,187,77,R
+ply895,Oleksandr,Zubkov,Ukraine,8/3/1996,Shakhtar Donetsk,11,Midfielder,182,78,L
+ply898,Andriy,Kulakov,Ukraine,4/28/1999,Shakhtar Donetsk,19,Forward,183,73,R
+ply899,Marian,Shved,Ukraine,7/16/1997,Shakhtar Donetsk,9,Forward,171,63,L
+ply900,Danylo,Sikan,Ukraine,4/16/2001,Shakhtar Donetsk,14,Forward,185,73,R
+ply902,Lassina,Traoré,Burkina Faso,1/12/2001,Shakhtar Donetsk,2,Forward,182,90,R
+ply905,Leo Brian,Kokubo,Japan,1/23/2001,SL Benfica,45,Goalkeeper,191,84,R
+ply906,Odisseas,Vlachodimos,Greece,4/26/1994,SL Benfica,99,Goalkeeper,188,78,R
+ply907,Álex,Grimaldo,Spain,9/20/1995,SL Benfica,3,Defender,171,69,L
+ply908,André,Almeida,Portugal,9/10/1990,SL Benfica,34,Defender,186,80,R
+ply910,Alexander,Bah,Denmark,12/9/1997,SL Benfica,6,Defender,183,76,R
+ply911,John Anthony,Brooks,USA,1/28/1993,SL Benfica,25,Defender,193,78,L
+ply912,Diogo,Gonçalves,Portugal,2/6/1997,SL Benfica,17,Defender,178,71,R
+ply913,Gil,Dias,Portugal,9/28/1996,SL Benfica,31,Defender,183,75,L
+ply916,Lucas,Veríssimo,Brazil,7/2/1995,SL Benfica,4,Defender,188,84,R
+ply918,Nicolás,Otamendi,Argentina,2/12/1988,SL Benfica,30,Defender,183,80,R
+ply920,Fredrik,Aursnes,Norway,12/10/1995,SL Benfica,8,Midfielder,179,71,R
+ply922,Julian,Draxler,Germany,9/20/1993,SL Benfica,93,Midfielder,185,72,R
+ply923,Enzo,Fernández,Argentina,1/17/2001,SL Benfica,13,Midfielder,180,77,R
+ply925,João,Mário,Portugal,1/19/1993,SL Benfica,20,Midfielder,179,73,R
+ply926,Paulo,Bernardo,Portugal,1/24/2002,SL Benfica,55,Midfielder,184,78,R
+ply927,Mihailo,Ristić,Serbia,10/31/1995,SL Benfica,23,Midfielder,180,79,L
+ply928,David,Neres,Brazil,3/3/1997,SL Benfica,7,Forward,175,66,L
+ply930,Gonçalo,Ramos,Portugal,6/20/2001,SL Benfica,88,Forward,185,79,R
+ply931,Henrique,Araújo,Portugal,1/19/2002,SL Benfica,39,Forward,180,69,R
+ply932,Petar,Musa,Croatia,3/4/1998,SL Benfica,33,Forward,190,81,R
+ply933,Rafa,Silva,Portugal,5/17/1993,SL Benfica,27,Forward,171,66,R
+ply934,Rodrigo,Pinho,Brazil,5/30/1991,SL Benfica,18,Forward,185,79,L
+ply1714,Ondřej,Kolář,Czech Republic,10/17/1994,Slavia Praha,1,Republic,193,81,R
+ply1715,Přemysl,Kovář,Czech Republic,10/14/1985,Slavia Praha,31,Republic,187,89,R
+ply1716,Aleš,Mandous,Czech Republic,4/21/1992,Slavia Praha,28,Republic,188,85,R
+ply1718,Jan,Bořil,Czech Republic,1/11/1991,Slavia Praha,18,Republic,175,75,R
+ply1719,Eduardo,Santos,Brazil,11/28/1997,Slavia Praha,12,Republic,196,90,R
+ply1721,David,Hovorka,Czech Republic,8/7/1993,Slavia Praha,2,Republic,179,73,R
+ply1722,Taras,Kacharaba,Ukraine,1/7/1995,Slavia Praha,30,Republic,189,79,R
+ply1723,Aiham,Ousou,Sweden,1/9/2000,Slavia Praha,4,Republic,186,77,R
+ply1724,Oscar,Dorley,Liberia,7/19/1998,Slavia Praha,19,Republic,174,66,L
+ply1726,Tomáš,Holeš,Czech Republic,3/31/1993,Slavia Praha,3,Republic,180,73,R
+ply1727,Jakub,Hromada,Slovakia,5/25/1996,Slavia Praha,25,Republic,180,76,R
+ply1728,David,Jurásek,Czech Republic,8/7/2000,Slavia Praha,33,Republic,182,77,R
+ply1732,Ondřej,Lingr,Czech Republic,10/7/1998,Slavia Praha,32,Republic,175,70,R
+ply1733,Lukáš,Masopust,Czech Republic,2/12/1993,Slavia Praha,8,Republic,179,76,R
+ply1735,Petr,Ševčík,Czech Republic,5/4/1994,Slavia Praha,23,Republic,172,66,R
+ply1737,Christ,Tiehi,Ivory Coast,6/16/1998,Slavia Praha,5,Republic,180,76,R
+ply1738,Ibrahim,Traoré,Ivory Coast,9/16/1988,Slavia Praha,27,Republic,186,80,R
+ply1742,Matěj,Jurásek,Czech Republic,8/30/2003,Slavia Praha,35,Republic,181,73,R
+ply1743,Václav,Jurečka,Czech Republic,6/26/1994,Slavia Praha,15,Republic,182,78,R
+ply1744,Peter,Olayinka,Nigeria,11/16/1995,Slavia Praha,9,Republic,188,77,R
+ply1745,Lukáš,Provod,Czech Republic,10/23/1996,Slavia Praha,17,Republic,189,84,L
+ply1746,Ivan,Schranz,Slovakia,9/13/1993,Slavia Praha,26,Republic,185,75,R
+ply1748,Yira,Sor,Nigeria,7/24/2000,Slavia Praha,20,Republic,174,69,R
+ply1749,Stanislav,Tecl,Czech Republic,9/1/1990,Slavia Praha,11,Republic,181,82,R
+ply2427,Aleksandr,Maksimenko,Russia,3/19/1998,Spartak Moskva,98,Goalkeeper,187,81,L
+ply2428,Aleksandr,Selikhov,Russia,4/7/1994,Spartak Moskva,57,Goalkeeper,190,85,R
+ply2429,Anton,Shitov,Russia,1/29/2000,Spartak Moskva,31,Goalkeeper,190,85,L
+ply2430,Mikhail,Volkov,Russia,4/10/2003,Spartak Moskva,95,Goalkeeper,185,81,R
+ply2431,Nikita,Chernov,Russia,1/14/1996,Spartak Moskva,23,Defender,188,80,R
+ply2432,Georgi,Dzhikiya,Russia,11/21/1993,Spartak Moskva,14,Defender,188,86,L
+ply2434,Leon,Klassen,Russia,5/29/2000,Spartak Moskva,5,Defender,174,70,L
+ply2435,Pavel,Maslov,Russia,4/14/2000,Spartak Moskva,29,Defender,184,75,R
+ply2436,Miha,Mevlja,Slovenia,6/12/1990,Spartak Moskva,32,Defender,190,83,R
+ply2437,Nikolai,Rasskazov,Russia,1/4/1998,Spartak Moskva,92,Defender,180,73,R
+ply2438,Maciej,Rybus,Poland,8/19/1989,Spartak Moskva,13,Defender,173,75,L
+ply2439,Danil,Denisov,Russia,10/21/2002,Spartak Moskva,97,Midfielder,185,72,R
+ply2440,Mikhail,Ignatov,Russia,5/4/2000,Spartak Moskva,22,Midfielder,187,78,R
+ply2441,Daniil,Khlusevich,Russia,2/26/2001,Spartak Moskva,82,Midfielder,182,80,R
+ply2442,Ruslan,Litvinov,Russia,8/18/2001,Spartak Moskva,68,Midfielder,184,74,R
+ply2443,Christopher,Martins,Luxembourg,2/19/1997,Spartak Moskva,35,Midfielder,187,80,R
+ply2444,Victor,Moses,Nigeria,12/12/1990,Spartak Moskva,8,Midfielder,177,79,R
+ply2445,Danil,Prutsev,Russia,3/25/2000,Spartak Moskva,25,Midfielder,174,64,R
+ply2446,Nail,Umyarov,Russia,6/27/2000,Spartak Moskva,18,Midfielder,182,73,R
+ply2447,Roman,Zobnin,Russia,2/11/1994,Spartak Moskva,47,Midfielder,185,78,R
+ply2450,Pavel,Meleshin,Russia,3/25/2004,Spartak Moskva,70,Forward,188,81,R
+ply2451,Shamar,Nicholson,Jamaica,3/16/1997,Spartak Moskva,11,Forward,192,85,R
+ply2452,Vitaliy,Shitov,Russia,5/7/2003,Spartak Moskva,76,Forward,176,70,R
+ply2453,Aleksandr,Sobolev,Russia,3/7/1997,Spartak Moskva,7,Forward,195,85,R
+ply2454,Anton,Zinkovskiy,Russia,4/14/1996,Spartak Moskva,17,Forward,170,60,R
+ply935,André,Paulo,Portugal,12/18/1996,Sporting CP,22,Goalkeeper,188,79,R
+ply936,Antonio,Adán,Spain,5/13/1987,Sporting CP,1,Goalkeeper,190,86,L
+ply938,Franco,Israel,Uruguay,4/22/2000,Sporting CP,12,Goalkeeper,186,79,R
+ply940,Sebastián,Coates,Uruguay,10/7/1990,Sporting CP,4,Defender,196,92,R
+ply941,Flávio,Nazinho,Portugal,7/20/2003,Sporting CP,71,Defender,179,72,L
+ply942,Gonçalo,Inácio,Portugal,8/25/2001,Sporting CP,25,Defender,186,77,L
+ply943,José,Marsà,Spain,3/4/2002,Sporting CP,63,Defender,185,80,L
+ply944,Matheus,Reis,Brazil,2/18/1995,Sporting CP,2,Defender,183,77,L
+ply946,Pedro,Porro,Spain,9/13/1999,Sporting CP,24,Defender,176,71,R
+ply947,Ricardo,Esgaio,Portugal,5/16/1993,Sporting CP,47,Defender,173,68,R
+ply948,Jerry St.,Juste,Netherlands,10/19/1996,Sporting CP,3,Defender,184,74,R
+ply950,Daniel,Bragança,Portugal,5/27/1999,Sporting CP,68,Midfielder,169,60,L
+ply951,Dário,Essugo,Portugal,3/14/2005,Sporting CP,84,Midfielder,179,76,R
+ply955,Hidemasa,Morita,Japan,5/10/1995,Sporting CP,5,Midfielder,177,75,R
+ply956,Manuel,Ugarte,Uruguay,4/11/2001,Sporting CP,15,Midfielder,182,73,R
+ply957,Arthur,Gomes,Brazil,7/3/1998,Sporting CP,33,Forward,174,68,R
+ply958,Marcus,Edwards,England,12/3/1998,Sporting CP,10,Forward,168,65,L
+ply960,Nuno,Santos,Portugal,2/13/1995,Sporting CP,11,Forward,176,73,L
+ply962,Pedro,Gonçalves,Portugal,6/28/1998,Sporting CP,28,Forward,173,65,R
+ply965,Tiago,Ferreira,Portugal,3/18/2002,Sporting CP,59,Forward,174,64,L
+ply1752,Hubert,Idasiak,Poland,2/3/2002,SSC Napoli,16,Goalkeeper,188,74,R
+ply1753,Davide,Marfella,Italy,9/15/1999,SSC Napoli,12,Goalkeeper,183,79,R
+ply1754,Alex,Meret,Italy,3/22/1997,SSC Napoli,1,Goalkeeper,190,82,L
+ply1755,Salvatore,Sirigu,Italy,1/12/1987,SSC Napoli,30,Goalkeeper,192,80,R
+ply1756,Giovanni Di,Lorenzo,Italy,8/4/1993,SSC Napoli,22,Defender,183,83,R
+ply1757,Juan,Jesus,Brazil,6/10/1991,SSC Napoli,5,Defender,185,83,L
+ply1758,Min-jae,Kim,South Korea,11/15/1996,SSC Napoli,3,Defender,190,88,R
+ply1759,Mário,Rui,Portugal,5/27/1991,SSC Napoli,6,Defender,170,67,L
+ply1760,Mathías,Olivera,Uruguay,10/31/1997,SSC Napoli,17,Defender,185,78,L
+ply1761,Leo,Østigård,Norway,11/28/1999,SSC Napoli,55,Defender,184,80,R
+ply1763,Alessandro,Zanoli,Italy,10/3/2000,SSC Napoli,59,Defender,188,76,R
+ply1764,Frank,Anguissa,Cameroon,11/16/1995,SSC Napoli,99,Midfielder,184,78,R
+ply1765,Diego,Demme,Germany,11/21/1991,SSC Napoli,4,Midfielder,170,68,R
+ply1766,Eljif,Elmas,North Macedonia,9/24/1999,SSC Napoli,7,Midfielder,182,74,R
+ply1767,Gianluca,Gaetano,Italy,5/5/2000,SSC Napoli,70,Midfielder,183,70,R
+ply1769,Tanguy,NDombèlé,France,12/28/1996,SSC Napoli,91,Midfielder,181,76,R
+ply1770,Karim,Zedadka,France,6/9/2000,SSC Napoli,31,Midfielder,182,67,R
+ply1773,Hirving,Lozano,Mexico,7/30/1995,SSC Napoli,11,Forward,175,70,R
+ply1774,Victor,Osimhen,Nigeria,12/29/1998,SSC Napoli,9,Forward,185,78,R
+ply1775,Matteo,Politano,Italy,8/3/1993,SSC Napoli,21,Forward,171,66,L
+ply1777,Giovanni,Simeone,Argentina,7/5/1995,SSC Napoli,18,Forward,181,81,R
+ply1778,Alessio,Zerbin,Italy,3/3/1999,SSC Napoli,23,Forward,182,75,R
+ply1432,Doğan,Alemdar,Turkey,10/29/2002,Stade Rennes,40,Goalkeeper,189,73,R
+ply1433,Elias,Damergy,Tunisia,10/17/2002,Stade Rennes,50,Goalkeeper,187,76,R
+ply1434,Alfred,Gomis,Senegal,9/5/1993,Stade Rennes,16,Goalkeeper,196,87,R
+ply1435,Steve,Mandanda,France,3/28/1985,Stade Rennes,30,Goalkeeper,185,82,R
+ply1436,Romain,Salin,France,7/29/1984,Stade Rennes,1,Goalkeeper,185,76,L
+ply1437,Lorenz,Assignon,France,6/22/2000,Stade Rennes,22,Defender,179,67,R
+ply1438,Jeanuël,Belocian,France,2/17/2005,Stade Rennes,33,Defender,186,73,L
+ply1440,Birger,Meling,Norway,12/17/1994,Stade Rennes,25,Defender,173,64,L
+ply1441,Warmed,Omari,France,4/23/2000,Stade Rennes,23,Defender,185,78,R
+ply1442,Joe,Rodon,Wales,10/22/1997,Stade Rennes,2,Defender,193,76,R
+ply1443,Arthur,Theate,Belgium,5/25/2000,Stade Rennes,5,Defender,186,79,L
+ply1444,Hamari,Traoré,Mali,1/27/1992,Stade Rennes,27,Defender,175,71,R
+ply1445,Adrien,Truffert,France,11/20/2001,Stade Rennes,3,Defender,173,63,L
+ply1446,Christopher,Wooh,France,9/18/2001,Stade Rennes,15,Defender,190,78,R
+ply1447,Benjamin,Bourigeaud,France,1/14/1994,Stade Rennes,14,Midfielder,178,68,R
+ply1449,Noah,Françoise,France,7/5/2003,Stade Rennes,35,Midfielder,173,59,R
+ply1450,Lovro,Majer,Croatia,1/17/1998,Stade Rennes,21,Midfielder,179,75,L
+ply1451,Baptiste,Santamaría,France,3/9/1995,Stade Rennes,8,Midfielder,183,73,R
+ply1452,Flavien,Tait,France,2/2/1993,Stade Rennes,20,Midfielder,175,70,R
+ply1453,Chimuanya,Ugochukwu,France,3/26/2004,Stade Rennes,26,Midfielder,188,83,R
+ply1455,Matthis,Abline,France,3/28/2003,Stade Rennes,28,Forward,176,70,R
+ply1456,Jérémy,Doku,Belgium,5/27/2002,Stade Rennes,11,Forward,171,61,R
+ply1457,Amine,Gouiri,France,2/16/2000,Stade Rennes,19,Forward,180,72,R
+ply1458,Arnaud,Kalimuendo,France,1/20/2002,Stade Rennes,9,Forward,178,78,R
+ply1459,Kamaldeen,Sulemana,Ghana,2/15/2002,Stade Rennes,10,Forward,174,68,R
+ply1460,Martin,Terrier,France,3/4/1997,Stade Rennes,7,Forward,184,73,R
+ply1781,Fraser,Forster,England,3/17/1988,Tottenham Hotspur,20,Goalkeeper,201,93,R
+ply1782,Hugo,Lloris,France,12/26/1986,Tottenham Hotspur,1,Goalkeeper,188,82,L
+ply1783,Ben,Davies,Wales,4/24/1993,Tottenham Hotspur,33,Defender,181,76,L
+ply1784,Eric,Dier,England,1/15/1994,Tottenham Hotspur,15,Defender,188,88,R
+ply1785,Matt,Doherty,Ireland,1/16/1992,Tottenham Hotspur,2,Defender,186,87,R
+ply1786,Emerson,Royal,Brazil,1/14/1999,Tottenham Hotspur,12,Defender,183,79,R
+ply1787,Malachi,Fagan-Walcott,England,3/11/2002,Tottenham Hotspur,46,Defender,189,77,R
+ply1788,Clément,Lenglet,France,6/17/1995,Tottenham Hotspur,34,Defender,186,81,L
+ply1789,Brooklyn,Lyons-Foster,England,12/1/2000,Tottenham Hotspur,53,Defender,181,70,R
+ply1791,Davinson,Sánchez,Colombia,6/12/1996,Tottenham Hotspur,6,Defender,187,81,R
+ply1792,Djed,Spence,England,8/9/2000,Tottenham Hotspur,24,Defender,184,71,R
+ply1793,Japhet,Tanganga,England,3/31/1999,Tottenham Hotspur,25,Defender,184,73,R
+ply1794,Yves,Bissouma,Mali,8/30/1996,Tottenham Hotspur,38,Midfielder,182,78,R
+ply1795,Jamie,Bowden,England,7/9/2001,Tottenham Hotspur,54,Midfielder,175,64,R
+ply1796,Pierre-Emile,Højbjerg,Denmark,8/5/1995,Tottenham Hotspur,5,Midfielder,185,81,R
+ply1797,Pape,Sarr,Senegal,9/14/2002,Tottenham Hotspur,29,Midfielder,180,68,R
+ply1798,Oliver,Skipp,England,9/16/2000,Tottenham Hotspur,4,Midfielder,175,70,R
+ply1799,Harvey,White,England,9/19/2001,Tottenham Hotspur,42,Midfielder,168,60,L
+ply1800,Bryan,Gil,Spain,2/11/2001,Tottenham Hotspur,11,Forward,175,67,L
+ply1801,Harry,Kane,England,7/28/1993,Tottenham Hotspur,10,Forward,188,86,R
+ply1802,Lucas,Moura,Brazil,8/13/1992,Tottenham Hotspur,27,Forward,172,70,R
+ply1804,Ryan,Sessegnon,England,5/18/2000,Tottenham Hotspur,19,Forward,178,70,L
+ply1814,Cristian,Rivero,Spain,3/21/1998,Valencia CF,13,Goalkeeper,188,75,R
+ply1815,Emilio,Bernad,Spain,9/22/1999,Valencia CF,42,Goalkeeper,184,72,L
+ply1816,Iago,Herrerín,Spain,1/25/1988,Valencia CF,1,Goalkeeper,187,89,R
+ply1818,Giorgi,Mamardashvili,Georgia,9/29/2000,Valencia CF,25,Goalkeeper,199,93,L
+ply1820,Eray,Cömert,Switzerland,2/4/1998,Valencia CF,24,Defender,183,80,R
+ply1822,Mouctar,Diakhaby,France,12/19/1996,Valencia CF,12,Defender,192,78,R
+ply1823,Dimitri,Foulquier,Guadeloupe,3/23/1993,Valencia CF,20,Defender,183,78,R
+ply1824,Gabriel,Paulista,Brazil,11/26/1990,Valencia CF,5,Defender,187,72,R
+ply1826,Jesús,Vázquez,Spain,1/2/2003,Valencia CF,21,Defender,182,79,L
+ply1828,Cenk,Özkaçar,Turkey,10/6/2000,Valencia CF,15,Defender,190,90,L
+ply1829,Rubén,Iranzo,Spain,3/14/2003,Valencia CF,39,Defender,182,63,R
+ply1830,Thierry,Correia,Portugal,3/9/1999,Valencia CF,2,Defender,179,69,R
+ply1831,Toni,Lato,Spain,11/21/1997,Valencia CF,3,Defender,171,64,L
+ply1832,André,Almeida,Portugal,5/30/2000,Valencia CF,18,Midfielder,172,62,R
+ply1833,Hugo,Guillamón,Spain,1/31/2000,Valencia CF,6,Midfielder,178,65,R
+ply1834,Ilaix,Moriba,Guinea,1/19/2003,Valencia CF,8,Midfielder,185,73,R
+ply1836,Yunus,Musah,USA,11/29/2002,Valencia CF,4,Midfielder,178,75,R
+ply1840,Edinson,Cavani,Uruguay,2/14/1987,Valencia CF,7,Forward,184,77,R
+ply1843,Hugo,Duro,Spain,11/10/1999,Valencia CF,19,Forward,182,76,L
+ply1845,Marcos,André,Brazil,10/20/1996,Valencia CF,22,Forward,185,78,R
+ply1846,Samu,Castillejo,Spain,1/18/1995,Valencia CF,11,Forward,182,67,L
+ply1847,Samuel,Lino,Brazil,12/23/1999,Valencia CF,16,Forward,178,69,R
+ply967,Koen,Casteels,Belgium,6/25/1992,VfL Wolfsburg,1,Goalkeeper,197,78,L
+ply968,Niklas,Klinger,Germany,10/13/1995,VfL Wolfsburg,30,Goalkeeper,187,85,R
+ply969,Pavao,Pervan,Austria,11/13/1987,VfL Wolfsburg,12,Goalkeeper,194,88,R
+ply971,Ridle,Baku,Germany,4/8/1998,VfL Wolfsburg,20,Defender,176,72,R
+ply972,Sebastiaan,Bornauw,Belgium,3/22/1999,VfL Wolfsburg,3,Defender,191,81,R
+ply974,Maxence,Lacroix,France,4/6/2000,VfL Wolfsburg,4,Defender,190,88,R
+ply975,Paulo,Otávio,Brazil,11/23/1994,VfL Wolfsburg,6,Defender,173,68,L
+ply976,Jérôme,Roussillon,France,1/6/1993,VfL Wolfsburg,15,Defender,175,80,L
+ply977,Micky van de,Ven,Netherlands,4/19/2001,VfL Wolfsburg,5,Defender,193,81,L
+ply978,Maximilian,Arnold,Germany,5/27/1994,VfL Wolfsburg,27,Midfielder,184,74,L
+ply979,Bartol,Franjić,Croatia,1/14/2000,VfL Wolfsburg,38,Midfielder,188,77,L
+ply980,Yannick,Gerhardt,Germany,3/13/1994,VfL Wolfsburg,31,Midfielder,184,81,L
+ply981,Josuha,Guilavogui,France,9/19/1990,VfL Wolfsburg,29,Midfielder,188,77,R
+ply982,Felix,Nmecha,Germany,10/10/2000,VfL Wolfsburg,22,Midfielder,188,74,R
+ply983,Kevin,Paredes,USA,5/7/2003,VfL Wolfsburg,40,Midfielder,175,61,L
+ply984,Maximilian,Philipp,Germany,3/1/1994,VfL Wolfsburg,17,Midfielder,183,79,R
+ply985,Mattias,Svanberg,Sweden,1/5/1999,VfL Wolfsburg,32,Midfielder,185,77,R
+ply987,Josip,Brekalo,Croatia,6/23/1998,VfL Wolfsburg,14,Forward,175,70,R
+ply988,Jakub,Kamiński,Poland,6/5/2002,VfL Wolfsburg,16,Forward,179,64,R
+ply989,Max,Kruse,Germany,3/19/1988,VfL Wolfsburg,9,Forward,180,76,L
+ply990,Omar,Marmoush,Egypt,2/7/1999,VfL Wolfsburg,33,Forward,183,81,R
+ply991,Lukas,Nmecha,Germany,12/14/1998,VfL Wolfsburg,10,Forward,185,80,R
+ply993,Luca,Waldschmidt,Germany,5/19/1996,VfL Wolfsburg,7,Forward,181,75,L
+ply994,Jonas,Wind,Denmark,2/7/1999,VfL Wolfsburg,23,Forward,190,82,R
+ply2129,Martin,Jedlička,Czech Republic,1/24/1998,Viktoria Plzeň,16,Republic,187,78,R
+ply2130,Jindřich,Staněk,Czech Republic,4/27/1996,Viktoria Plzeň,36,Republic,191,93,R
+ply2131,Marián,Tvrdoň,Slovakia,8/18/1994,Viktoria Plzeň,13,Republic,194,86,R
+ply2132,Milan,Havel,Czech Republic,8/7/1994,Viktoria Plzeň,24,Republic,183,76,R
+ply2133,Lukáš,Hejda,Czech Republic,3/9/1990,Viktoria Plzeň,2,Republic,189,85,R
+ply2134,Libor,Holík,Czech Republic,5/12/1998,Viktoria Plzeň,44,Republic,174,72,R
+ply2135,Václav,Jemelka,Czech Republic,6/23/1995,Viktoria Plzeň,21,Republic,186,77,L
+ply2136,Filip,Kaša,Czech Republic,1/1/1994,Viktoria Plzeň,35,Republic,190,84,R
+ply2137,Luděk,Pernica,Czech Republic,6/16/1990,Viktoria Plzeň,4,Republic,187,90,R
+ply2138,Radim,Řezník,Czech Republic,1/20/1989,Viktoria Plzeň,14,Republic,183,82,R
+ply2139,Mohamed,Tijani,Benin,7/10/1997,Viktoria Plzeň,3,Republic,188,78,L
+ply2142,Pavel,Bucha,Czech Republic,3/11/1998,Viktoria Plzeň,20,Republic,177,73,R
+ply2143,Aleš,Čermák,Czech Republic,10/1/1994,Viktoria Plzeň,25,Republic,181,74,R
+ply2144,Erik,Jirka,Slovakia,9/19/1997,Viktoria Plzeň,77,Republic,184,73,R
+ply2145,Lukáš,Kalvach,Czech Republic,7/19/1995,Viktoria Plzeň,23,Republic,183,77,R
+ply2146,Jan,Kopic,Czech Republic,6/4/1990,Viktoria Plzeň,10,Republic,180,81,R
+ply2148,Modou,N'Diaye,Senegal,10/29/1996,Viktoria Plzeň,99,Republic,184,71,L
+ply2151,Fortune,Bassey,Nigeria,10/6/1998,Viktoria Plzeň,90,Republic,186,77,R
+ply2152,Tomáš,Chorý,Czech Republic,1/26/1995,Viktoria Plzeň,15,Republic,199,101,R
+ply2154,Jan,Kliment,Czech Republic,9/1/1993,Viktoria Plzeň,9,Republic,185,76,R
+ply2155,Jhon,Mosquera,Colombia,5/8/1990,Viktoria Plzeň,18,Republic,186,78,L
+ply2157,Jan,Sýkora,Czech Republic,12/29/1993,Viktoria Plzeň,7,Republic,171,64,L
+ply1004,Pepe,Reina,Spain,8/31/1982,Villarreal CF,1,Goalkeeper,188,92,R
+ply1005,Gerónimo,Rulli,Argentina,5/20/1992,Villarreal CF,13,Goalkeeper,189,84,R
+ply1006,Alberto,Moreno,Spain,7/5/1992,Villarreal CF,18,Defender,171,65,L
+ply1008,De la,Fuente,Spain,2/26/1999,Villarreal CF,37,Defender,179,76,R
+ply1009,Juan,Foyth,Argentina,1/12/1998,Villarreal CF,8,Defender,187,69,R
+ply1010,Jorge,Cuenca,Spain,11/17/1999,Villarreal CF,5,Defender,190,75,L
+ply1011,Kiko,Femenía,Spain,2/2/1991,Villarreal CF,2,Defender,171,61,R
+ply1012,Aïssa,Mandi,Algeria,10/22/1991,Villarreal CF,23,Defender,184,78,R
+ply1013,Johan,Mojica,Colombia,8/21/1992,Villarreal CF,12,Defender,185,66,L
+ply1014,Pau,Torres,Spain,1/16/1997,Villarreal CF,4,Defender,191,80,L
+ply1016,Raúl,Albiol,Spain,9/4/1985,Villarreal CF,3,Defender,190,82,R
+ply1017,Étienne,Capoue,France,7/11/1988,Villarreal CF,6,Midfielder,189,80,R
+ply1018,Carlo,García,Spain,2/12/2001,Villarreal CF,28,Midfielder,182,75,R
+ply1019,Francis,Coquelin,France,5/13/1991,Villarreal CF,19,Midfielder,177,73,R
+ply1020,Dani,Parejo,Spain,4/16/1989,Villarreal CF,10,Midfielder,182,74,R
+ply1021,Giovani Lo,Celso,Argentina,4/9/1996,Villarreal CF,17,Midfielder,177,68,L
+ply1022,Manu,Morlanes,Spain,1/12/1999,Villarreal CF,20,Midfielder,178,75,R
+ply1026,Álex,Baena,Spain,7/20/2001,Villarreal CF,16,Forward,174,69,R
+ply1027,Samuel,Chukwueze,Nigeria,5/22/1999,Villarreal CF,11,Forward,172,70,L
+ply1028,Arnaut,Danjuma,Netherlands,1/31/1997,Villarreal CF,9,Forward,178,74,R
+ply1029,Fer,Niño,Spain,10/24/2000,Villarreal CF,34,Forward,191,81,R
+ply1030,Gerard,Moreno,Spain,4/7/1992,Villarreal CF,7,Forward,180,77,L
+ply1031,Nicolas,Jackson,Senegal,6/20/2001,Villarreal CF,15,Forward,186,80,R
+ply1032,José,Morales,Spain,7/23/1987,Villarreal CF,22,Forward,180,70,R
+ply1037,Mikhail,Kerzhakov,Russia,1/28/1987,Zenit St. Petersburg,41,Goalkeeper,191,88,R
+ply1038,Georgiy,Korolev,Russia,8/22/2003,Zenit St. Petersburg,95,Goalkeeper,196,80,R
+ply1039,Daniil,Odoevskiy,Russia,1/22/2003,Zenit St. Petersburg,71,Goalkeeper,190,78,L
+ply1040,Arsen,Adamov,Russia,10/20/1999,Zenit St. Petersburg,23,Defender,180,69,R
+ply1042,Dmitriy,Chistyakov,Russia,1/13/1994,Zenit St. Petersburg,2,Defender,185,79,R
+ply1043,Douglas,Santos,Brazil,3/22/1994,Zenit St. Petersburg,3,Defender,175,70,L
+ply1044,Vyacheslav,Karavaev,Russia,5/20/1995,Zenit St. Petersburg,15,Defender,175,70,R
+ply1045,Danil,Krugovoy,Russia,5/28/1998,Zenit St. Petersburg,4,Defender,175,70,L
+ply1046,Dejan,Lovren,Croatia,7/5/1989,Zenit St. Petersburg,6,Defender,188,84,R
+ply1048,Wilmar,Barrios,Colombia,10/17/1993,Zenit St. Petersburg,5,Midfielder,178,74,R
+ply1050,Aleksandr,Erokhin,Russia,10/13/1989,Zenit St. Petersburg,21,Midfielder,195,80,R
+ply1051,Evgeny,Kim,Russia,5/17/2003,Zenit St. Petersburg,72,Midfielder,181,72,R
+ply1052,Daler,Kuzyaev,Russia,1/15/1993,Zenit St. Petersburg,14,Midfielder,182,74,R
+ply1053,Dmitriy,Sergeev,Russia,4/3/2000,Zenit St. Petersburg,45,Midfielder,183,73,R
+ply1056,Zelimkhan,Bakaev,Russia,7/1/1996,Zenit St. Petersburg,7,Forward,180,77,L
+ply1057,Mateo,Cassierra,Colombia,4/13/1997,Zenit St. Petersburg,30,Forward,183,75,R
+ply1060,Andrey,Mostovoy,Russia,11/5/1997,Zenit St. Petersburg,17,Forward,180,77,R
+ply1061,Ivan,Sergeev,Russia,5/11/1995,Zenit St. Petersburg,33,Forward,184,75,R
+ply1062,Aleksey,Sutormin,Russia,1/10/1994,Zenit St. Petersburg,19,Forward,188,79,R
